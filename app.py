@@ -13,6 +13,7 @@ load_dotenv()
 from github_api.github_api import GitHubAPI
 from filtering.noise_filter import filter_commits
 from pipeline.cp4_pipeline import CP4Pipeline, RetrievalConfig
+from pipeline.rolling_pipeline import RollingConfig, RollingPipeline
 from llm_api.llm_client import LLMClient
 from ui.sidebar import render_sidebar
 from ui.tab_commits import render_commits_tab, default_oldest
@@ -101,44 +102,71 @@ if config["run_all_btn"]:
                     st.session_state["all_shas"] = all_shas
                     st.session_state["current_repo_key"] = repo_key
 
-                # 2. Initialize pipeline (CP4Pipeline handles commit fetching, parsing, and filtering internally)
+                # 2. Initialize & run pipeline
                 embed_fn = load_embedder("bge-m3")
                 newest_sha = st.session_state.get("selected_newest_sha", all_shas[0])
                 oldest_sha = st.session_state.get("selected_oldest_sha", default_oldest(all_shas))
-                pipe = CP4Pipeline(api, embed_fn, newest_sha, oldest_sha, embedder_name="bge-m3")
-
-                # 3. Configure retrieval
                 prompt_path = get_prompt_path(config["prompt_name"])
-                retrieval_cfg = RetrievalConfig(
-                    name="end_to_end",
-                    chunking=config["chunking"],
-                    use_filter=config["use_filter"],
-                    force_include=config["force_include"],
-                    queries=get_queries(config),
-                    k=config["top_k"],
-                    prompt_file=prompt_path,
-                )
 
-                # 4. Single call to summarize
-                out = pipe.summarize(retrieval_cfg, llm_key=config["openai_key"])
+                if config.get("rolling_mode"):
+                    rolling_cfg = RollingConfig(
+                        name="end_to_end_rolling",
+                        chunking=config["chunking"],
+                        use_filter=config["use_filter"],
+                        force_include=config["force_include"],
+                        queries=get_queries(config),
+                        k=config["top_k"],
+                        prompt_file=prompt_path,
+                        window_size=config.get("window_size", 100),
+                    )
+                    rolling = RollingPipeline(api, embed_fn, newest_sha, oldest_sha, embedder_name="bge-m3")
+                    progress_bar = st.sidebar.progress(0.0, text="Running rolling windows...")
 
-                # 5. Store state so Tabs 1, 2, and 3 reflect the run
-                st.session_state["cp4_pipeline"] = pipe
-                st.session_state["retrieval_config"] = retrieval_cfg
-                st.session_state["retrieved_shas"] = [s for s in pipe.retrieve(retrieval_cfg)]
-                st.session_state["generated_summary"] = out["response"]
-                st.session_state["summary_model"] = "gpt-4o-mini"
-                st.session_state["summary_prompt"] = prompt_path.name
+                    def _on_win(idx: int, total: int, _snap: dict) -> None:
+                        progress_bar.progress(idx / total, text=f"Window {idx}/{total} complete")
 
-                st.session_state["range_shas"] = pipe.range_shas
-                st.session_state["selected_newest_sha"] = newest_sha
-                st.session_state["selected_oldest_sha"] = oldest_sha
-                st.session_state["raw_commits"] = [pipe.raw[s] for s in pipe.range_shas]
-                st.session_state["kept_commits"] = [pipe.raw[s] for s in pipe.kept_shas]
-                st.session_state["dropped_commits"] = pipe.dropped
-                st.session_state["kept_shas"] = pipe.kept_shas
+                    out = rolling.summarize(rolling_cfg, llm_key=config["openai_key"], on_window_done=_on_win)
+                    progress_bar.empty()
 
-                st.sidebar.success("✅ Full pipeline completed! Tabs 1, 2, and 3 are populated.")
+                    st.session_state["retrieval_config"] = rolling_cfg
+                    st.session_state["rolling_windows"] = out["windows"]
+                    st.session_state["generated_summary"] = out["response"]
+                    st.session_state["summary_model"] = "gpt-4o-mini"
+                    st.session_state["summary_prompt"] = prompt_path.name
+                    st.session_state["selected_newest_sha"] = newest_sha
+                    st.session_state["selected_oldest_sha"] = oldest_sha
+                    st.sidebar.success(f"✅ Rolling pipeline completed ({len(out['windows'])} windows)! See Tab 3.")
+                else:
+                    st.session_state.pop("rolling_windows", None)
+                    pipe = CP4Pipeline(api, embed_fn, newest_sha, oldest_sha, embedder_name="bge-m3")
+                    retrieval_cfg = RetrievalConfig(
+                        name="end_to_end",
+                        chunking=config["chunking"],
+                        use_filter=config["use_filter"],
+                        force_include=config["force_include"],
+                        queries=get_queries(config),
+                        k=config["top_k"],
+                        prompt_file=prompt_path,
+                    )
+                    out = pipe.summarize(retrieval_cfg, llm_key=config["openai_key"])
+
+                    # Store state so Tabs 1, 2, and 3 reflect the run
+                    st.session_state["cp4_pipeline"] = pipe
+                    st.session_state["retrieval_config"] = retrieval_cfg
+                    st.session_state["retrieved_shas"] = [s for s in pipe.retrieve(retrieval_cfg)]
+                    st.session_state["generated_summary"] = out["response"]
+                    st.session_state["summary_model"] = "gpt-4o-mini"
+                    st.session_state["summary_prompt"] = prompt_path.name
+
+                    st.session_state["range_shas"] = pipe.range_shas
+                    st.session_state["selected_newest_sha"] = newest_sha
+                    st.session_state["selected_oldest_sha"] = oldest_sha
+                    st.session_state["raw_commits"] = [pipe.raw[s] for s in pipe.range_shas]
+                    st.session_state["kept_commits"] = [pipe.raw[s] for s in pipe.kept_shas]
+                    st.session_state["dropped_commits"] = pipe.dropped
+                    st.session_state["kept_shas"] = pipe.kept_shas
+
+                    st.sidebar.success("✅ Full pipeline completed! Tabs 1, 2, and 3 are populated.")
             except Exception as e:
                 st.sidebar.error(f"Pipeline failed: {e}")
 

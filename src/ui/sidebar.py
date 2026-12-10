@@ -144,6 +144,24 @@ def render_sidebar() -> Dict[str, Any]:
         index=0,
     )
 
+    rolling_mode = st.sidebar.checkbox(
+        "Rolling Window Mode (Large Repos)",
+        value=False,
+        help="Splits large commit ranges into chronological windows and iteratively updates a Living Document.",
+    )
+    window_size = 100
+    if rolling_mode:
+        window_size = int(
+            st.sidebar.number_input(
+                "Commits per Window",
+                min_value=20,
+                max_value=300,
+                value=100,
+                step=10,
+                help="Number of commits processed in each chronological window.",
+            )
+        )
+
     st.sidebar.divider()
     run_all_btn = st.sidebar.button(
         "⚡ Run Full Pipeline (End-to-End)",
@@ -167,4 +185,6 @@ def render_sidebar() -> Dict[str, Any]:
         "custom_query": custom_query,
         "top_k": top_k,
         "prompt_name": prompt_name,
+        "rolling_mode": rolling_mode,
+        "window_size": window_size,
     }
