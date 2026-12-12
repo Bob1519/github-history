@@ -1,0 +1,345 @@
+{
+  "repo": "fastapi/fastapi",
+  "range": "0.99.0 -> 0.103.0",
+  "range_commits": 155,
+  "history_commits": 8134,
+  "num_milestones": 9,
+  "embedder": "hashing",
+  "window_size": 100,
+  "configs": {
+    "single_v1": {
+      "rolling": false,
+      "filter_version": "v1",
+      "kept_commits": 151,
+      "commits_in_context": 23,
+      "llm_calls": 1,
+      "max_window_context_chars": 50162,
+      "total_window_context_chars": 50162,
+      "milestones_covered": 4,
+      "milestones_total": 9,
+      "missed_ids": [
+        "separate_io_schemas",
+        "response_validation_error_details",
+        "serialization_mode",
+        "anyurl_compat",
+        "json_schema_bools"
+      ],
+      "relevant_commits_in_context": 2,
+      "context_precision": 0.087,
+      "by_milestone": [
+        {
+          "id": "openapi_examples",
+          "version": null,
+          "covered": true,
+          "position": 0.981
+        },
+        {
+          "id": "separate_io_schemas",
+          "version": null,
+          "covered": false,
+          "position": 0.935
+        },
+        {
+          "id": "response_validation_error_details",
+          "version": null,
+          "covered": false,
+          "position": 0.818
+        },
+        {
+          "id": "serialization_mode",
+          "version": null,
+          "covered": false,
+          "position": 0.526
+        },
+        {
+          "id": "anyurl_compat",
+          "version": null,
+          "covered": false,
+          "position": 0.136
+        },
+        {
+          "id": "pydantic_v2",
+          "version": null,
+          "covered": true,
+          "position": 0.045
+        },
+        {
+          "id": "new_param_fields",
+          "version": null,
+          "covered": true,
+          "position": 0.045
+        },
+        {
+          "id": "pydantic_settings",
+          "version": null,
+          "covered": true,
+          "position": 0.045
+        },
+        {
+          "id": "json_schema_bools",
+          "version": null,
+          "covered": false,
+          "position": 0.019
+        }
+      ],
+      "per_window": null,
+      "seconds": 0.0
+    },
+    "single_v2": {
+      "rolling": false,
+      "filter_version": "v2",
+      "kept_commits": 36,
+      "commits_in_context": 18,
+      "llm_calls": 1,
+      "max_window_context_chars": 61012,
+      "total_window_context_chars": 61012,
+      "milestones_covered": 7,
+      "milestones_total": 9,
+      "missed_ids": [
+        "response_validation_error_details",
+        "anyurl_compat"
+      ],
+      "relevant_commits_in_context": 5,
+      "context_precision": 0.278,
+      "by_milestone": [
+        {
+          "id": "openapi_examples",
+          "version": null,
+          "covered": true,
+          "position": 0.981
+        },
+        {
+          "id": "separate_io_schemas",
+          "version": null,
+          "covered": true,
+          "position": 0.935
+        },
+        {
+          "id": "response_validation_error_details",
+          "version": null,
+          "covered": false,
+          "position": 0.818
+        },
+        {
+          "id": "serialization_mode",
+          "version": null,
+          "covered": true,
+          "position": 0.526
+        },
+        {
+          "id": "anyurl_compat",
+          "version": null,
+          "covered": false,
+          "position": 0.136
+        },
+        {
+          "id": "pydantic_v2",
+          "version": null,
+          "covered": true,
+          "position": 0.045
+        },
+        {
+          "id": "new_param_fields",
+          "version": null,
+          "covered": true,
+          "position": 0.045
+        },
+        {
+          "id": "pydantic_settings",
+          "version": null,
+          "covered": true,
+          "position": 0.045
+        },
+        {
+          "id": "json_schema_bools",
+          "version": null,
+          "covered": true,
+          "position": 0.019
+        }
+      ],
+      "per_window": null,
+      "seconds": 0.0
+    },
+    "rolling_v1": {
+      "rolling": true,
+      "filter_version": "v1",
+      "kept_commits": 151,
+      "commits_in_context": 40,
+      "llm_calls": 2,
+      "max_window_context_chars": 60517,
+      "total_window_context_chars": 102634,
+      "milestones_covered": 5,
+      "milestones_total": 9,
+      "missed_ids": [
+        "response_validation_error_details",
+        "serialization_mode",
+        "anyurl_compat",
+        "json_schema_bools"
+      ],
+      "relevant_commits_in_context": 3,
+      "context_precision": 0.075,
+      "by_milestone": [
+        {
+          "id": "openapi_examples",
+          "version": null,
+          "covered": true,
+          "position": 0.981
+        },
+        {
+          "id": "separate_io_schemas",
+          "version": null,
+          "covered": true,
+          "position": 0.935
+        },
+        {
+          "id": "response_validation_error_details",
+          "version": null,
+          "covered": false,
+          "position": 0.818
+        },
+        {
+          "id": "serialization_mode",
+          "version": null,
+          "covered": false,
+          "position": 0.526
+        },
+        {
+          "id": "anyurl_compat",
+          "version": null,
+          "covered": false,
+          "position": 0.136
+        },
+        {
+          "id": "pydantic_v2",
+          "version": null,
+          "covered": true,
+          "position": 0.045
+        },
+        {
+          "id": "new_param_fields",
+          "version": null,
+          "covered": true,
+          "position": 0.045
+        },
+        {
+          "id": "pydantic_settings",
+          "version": null,
+          "covered": true,
+          "position": 0.045
+        },
+        {
+          "id": "json_schema_bools",
+          "version": null,
+          "covered": false,
+          "position": 0.019
+        }
+      ],
+      "per_window": [
+        {
+          "commits": 100,
+          "kept": 98,
+          "retrieved": 20,
+          "context_chars": 42117,
+          "covered": 3
+        },
+        {
+          "commits": 55,
+          "kept": 53,
+          "retrieved": 20,
+          "context_chars": 60517,
+          "covered": 2
+        }
+      ],
+      "seconds": 0.1
+    },
+    "rolling_v2": {
+      "rolling": true,
+      "filter_version": "v2",
+      "kept_commits": 38,
+      "commits_in_context": 27,
+      "llm_calls": 2,
+      "max_window_context_chars": 39477,
+      "total_window_context_chars": 76580,
+      "milestones_covered": 8,
+      "milestones_total": 9,
+      "missed_ids": [
+        "anyurl_compat"
+      ],
+      "relevant_commits_in_context": 6,
+      "context_precision": 0.222,
+      "by_milestone": [
+        {
+          "id": "openapi_examples",
+          "version": null,
+          "covered": true,
+          "position": 0.981
+        },
+        {
+          "id": "separate_io_schemas",
+          "version": null,
+          "covered": true,
+          "position": 0.935
+        },
+        {
+          "id": "response_validation_error_details",
+          "version": null,
+          "covered": true,
+          "position": 0.818
+        },
+        {
+          "id": "serialization_mode",
+          "version": null,
+          "covered": true,
+          "position": 0.526
+        },
+        {
+          "id": "anyurl_compat",
+          "version": null,
+          "covered": false,
+          "position": 0.136
+        },
+        {
+          "id": "pydantic_v2",
+          "version": null,
+          "covered": true,
+          "position": 0.045
+        },
+        {
+          "id": "new_param_fields",
+          "version": null,
+          "covered": true,
+          "position": 0.045
+        },
+        {
+          "id": "pydantic_settings",
+          "version": null,
+          "covered": true,
+          "position": 0.045
+        },
+        {
+          "id": "json_schema_bools",
+          "version": null,
+          "covered": true,
+          "position": 0.019
+        }
+      ],
+      "per_window": [
+        {
+          "commits": 100,
+          "kept": 26,
+          "retrieved": 17,
+          "context_chars": 39477,
+          "covered": 5
+        },
+        {
+          "commits": 55,
+          "kept": 12,
+          "retrieved": 10,
+          "context_chars": 37103,
+          "covered": 3
+        }
+      ],
+      "seconds": 0.1
+    }
+  }
+}

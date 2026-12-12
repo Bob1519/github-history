@@ -1,7 +1,7 @@
 from typing import Dict, Any, List
 import pandas as pd
 import streamlit as st
-from filtering.noise_filter import filter_commits
+from filtering.noise_filter import FILTER_RULES, filter_commits
 
 # Each commit in the selected range costs one GitHub API call the first time it is loaded, so the
 # default range is the newest DEFAULT_WINDOW commits rather than the whole history (fastapi has
@@ -90,7 +90,8 @@ def render_commits_tab(config: Dict[str, Any]):
     # Filter Commits
     first_sha, last_sha = range_shas[-1], range_shas[0]
     if config["use_filter"]:
-        kept, dropped = filter_commits(raw_commits, keep_shas=(first_sha, last_sha))
+        kept, dropped = filter_commits(raw_commits, keep_shas=(first_sha, last_sha),
+                                       rules=FILTER_RULES[config.get("filter_version", "v1")])
     else:
         kept = raw_commits
         dropped = []

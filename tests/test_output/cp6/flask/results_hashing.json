@@ -1,0 +1,361 @@
+{
+  "repo": "pallets/flask",
+  "range": "3.0.3 -> 3.1.0",
+  "range_commits": 118,
+  "history_commits": 5566,
+  "num_milestones": 10,
+  "embedder": "hashing",
+  "window_size": 100,
+  "configs": {
+    "single_v1": {
+      "rolling": false,
+      "filter_version": "v1",
+      "kept_commits": 70,
+      "commits_in_context": 21,
+      "llm_calls": 1,
+      "max_window_context_chars": 38212,
+      "total_window_context_chars": 38212,
+      "milestones_covered": 5,
+      "milestones_total": 10,
+      "missed_ids": [
+        "min_dependencies",
+        "resource_limits",
+        "partitioned_cookie",
+        "secret_key_rotation",
+        "trusted_hosts"
+      ],
+      "relevant_commits_in_context": 5,
+      "context_precision": 0.238,
+      "by_milestone": [
+        {
+          "id": "drop_py38",
+          "version": null,
+          "covered": true,
+          "position": 0.735
+        },
+        {
+          "id": "min_dependencies",
+          "version": null,
+          "covered": false,
+          "position": 0.769
+        },
+        {
+          "id": "automatic_options",
+          "version": null,
+          "covered": true,
+          "position": 0.342
+        },
+        {
+          "id": "open_resource_encoding",
+          "version": null,
+          "covered": true,
+          "position": 0.419
+        },
+        {
+          "id": "resource_limits",
+          "version": null,
+          "covered": false,
+          "position": 0.786
+        },
+        {
+          "id": "partitioned_cookie",
+          "version": null,
+          "covered": false,
+          "position": 0.803
+        },
+        {
+          "id": "env_file_precedence",
+          "version": null,
+          "covered": true,
+          "position": 0.872
+        },
+        {
+          "id": "secret_key_rotation",
+          "version": null,
+          "covered": false,
+          "position": 0.889
+        },
+        {
+          "id": "server_name_matching",
+          "version": null,
+          "covered": true,
+          "position": 0.923
+        },
+        {
+          "id": "trusted_hosts",
+          "version": null,
+          "covered": false,
+          "position": 0.94
+        }
+      ],
+      "per_window": null,
+      "seconds": 0.0
+    },
+    "single_v2": {
+      "rolling": false,
+      "filter_version": "v2",
+      "kept_commits": 64,
+      "commits_in_context": 21,
+      "llm_calls": 1,
+      "max_window_context_chars": 42310,
+      "total_window_context_chars": 42310,
+      "milestones_covered": 6,
+      "milestones_total": 10,
+      "missed_ids": [
+        "min_dependencies",
+        "resource_limits",
+        "partitioned_cookie",
+        "trusted_hosts"
+      ],
+      "relevant_commits_in_context": 6,
+      "context_precision": 0.286,
+      "by_milestone": [
+        {
+          "id": "drop_py38",
+          "version": null,
+          "covered": true,
+          "position": 0.735
+        },
+        {
+          "id": "min_dependencies",
+          "version": null,
+          "covered": false,
+          "position": 0.769
+        },
+        {
+          "id": "automatic_options",
+          "version": null,
+          "covered": true,
+          "position": 0.342
+        },
+        {
+          "id": "open_resource_encoding",
+          "version": null,
+          "covered": true,
+          "position": 0.419
+        },
+        {
+          "id": "resource_limits",
+          "version": null,
+          "covered": false,
+          "position": 0.786
+        },
+        {
+          "id": "partitioned_cookie",
+          "version": null,
+          "covered": false,
+          "position": 0.803
+        },
+        {
+          "id": "env_file_precedence",
+          "version": null,
+          "covered": true,
+          "position": 0.872
+        },
+        {
+          "id": "secret_key_rotation",
+          "version": null,
+          "covered": true,
+          "position": 0.889
+        },
+        {
+          "id": "server_name_matching",
+          "version": null,
+          "covered": true,
+          "position": 0.923
+        },
+        {
+          "id": "trusted_hosts",
+          "version": null,
+          "covered": false,
+          "position": 0.94
+        }
+      ],
+      "per_window": null,
+      "seconds": 0.0
+    },
+    "rolling_v1": {
+      "rolling": true,
+      "filter_version": "v1",
+      "kept_commits": 70,
+      "commits_in_context": 21,
+      "llm_calls": 1,
+      "max_window_context_chars": 38212,
+      "total_window_context_chars": 38212,
+      "milestones_covered": 5,
+      "milestones_total": 10,
+      "missed_ids": [
+        "min_dependencies",
+        "resource_limits",
+        "partitioned_cookie",
+        "secret_key_rotation",
+        "trusted_hosts"
+      ],
+      "relevant_commits_in_context": 5,
+      "context_precision": 0.238,
+      "by_milestone": [
+        {
+          "id": "drop_py38",
+          "version": null,
+          "covered": true,
+          "position": 0.735
+        },
+        {
+          "id": "min_dependencies",
+          "version": null,
+          "covered": false,
+          "position": 0.769
+        },
+        {
+          "id": "automatic_options",
+          "version": null,
+          "covered": true,
+          "position": 0.342
+        },
+        {
+          "id": "open_resource_encoding",
+          "version": null,
+          "covered": true,
+          "position": 0.419
+        },
+        {
+          "id": "resource_limits",
+          "version": null,
+          "covered": false,
+          "position": 0.786
+        },
+        {
+          "id": "partitioned_cookie",
+          "version": null,
+          "covered": false,
+          "position": 0.803
+        },
+        {
+          "id": "env_file_precedence",
+          "version": null,
+          "covered": true,
+          "position": 0.872
+        },
+        {
+          "id": "secret_key_rotation",
+          "version": null,
+          "covered": false,
+          "position": 0.889
+        },
+        {
+          "id": "server_name_matching",
+          "version": null,
+          "covered": true,
+          "position": 0.923
+        },
+        {
+          "id": "trusted_hosts",
+          "version": null,
+          "covered": false,
+          "position": 0.94
+        }
+      ],
+      "per_window": [
+        {
+          "commits": 118,
+          "kept": 70,
+          "retrieved": 21,
+          "context_chars": 38212,
+          "covered": 5
+        }
+      ],
+      "seconds": 0.0
+    },
+    "rolling_v2": {
+      "rolling": true,
+      "filter_version": "v2",
+      "kept_commits": 64,
+      "commits_in_context": 21,
+      "llm_calls": 1,
+      "max_window_context_chars": 42310,
+      "total_window_context_chars": 42310,
+      "milestones_covered": 6,
+      "milestones_total": 10,
+      "missed_ids": [
+        "min_dependencies",
+        "resource_limits",
+        "partitioned_cookie",
+        "trusted_hosts"
+      ],
+      "relevant_commits_in_context": 6,
+      "context_precision": 0.286,
+      "by_milestone": [
+        {
+          "id": "drop_py38",
+          "version": null,
+          "covered": true,
+          "position": 0.735
+        },
+        {
+          "id": "min_dependencies",
+          "version": null,
+          "covered": false,
+          "position": 0.769
+        },
+        {
+          "id": "automatic_options",
+          "version": null,
+          "covered": true,
+          "position": 0.342
+        },
+        {
+          "id": "open_resource_encoding",
+          "version": null,
+          "covered": true,
+          "position": 0.419
+        },
+        {
+          "id": "resource_limits",
+          "version": null,
+          "covered": false,
+          "position": 0.786
+        },
+        {
+          "id": "partitioned_cookie",
+          "version": null,
+          "covered": false,
+          "position": 0.803
+        },
+        {
+          "id": "env_file_precedence",
+          "version": null,
+          "covered": true,
+          "position": 0.872
+        },
+        {
+          "id": "secret_key_rotation",
+          "version": null,
+          "covered": true,
+          "position": 0.889
+        },
+        {
+          "id": "server_name_matching",
+          "version": null,
+          "covered": true,
+          "position": 0.923
+        },
+        {
+          "id": "trusted_hosts",
+          "version": null,
+          "covered": false,
+          "position": 0.94
+        }
+      ],
+      "per_window": [
+        {
+          "commits": 118,
+          "kept": 64,
+          "retrieved": 21,
+          "context_chars": 42310,
+          "covered": 6
+        }
+      ],
+      "seconds": 0.0
+    }
+  }
+}

@@ -127,6 +127,7 @@ def render_retrieval_tab(config: Dict[str, Any]):
                     newest_sha=newest_sha,
                     oldest_sha=oldest_sha,
                     embedder_name=embedder_choice,
+                    filter_version=config.get("filter_version", "v1"),
                 )
                 retrieval_cfg = RetrievalConfig(
                     name="ui_retrieval",

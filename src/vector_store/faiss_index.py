@@ -38,11 +38,15 @@ def _normalize(vectors: np.ndarray) -> np.ndarray:
 
 class CommitVectorStore:
     def __init__(self, embed_fn: EmbedFn, name: str = "repo",
-                 index_dir: Path = Path("faiss_cache"), index_type: str = "flat"):
+                 index_dir: Path = Path("faiss_cache"), index_type: str = "flat",
+                 embedding_cache_name: Optional[str] = None):
         if index_type not in INDEX_TYPES:
             raise ValueError(f"index_type must be one of {INDEX_TYPES}")
         self.embed_fn = embed_fn
         self.name = name
+        # Several stores can share one embedding cache (e.g. the per-window stores of the rolling
+        # pipeline and the single-pass store over the same commits), so a commit is embedded once.
+        self.embedding_cache_name = embedding_cache_name or name
         self.index_dir = Path(index_dir)
         self.index_dir.mkdir(parents=True, exist_ok=True)
         self.index_type = index_type
@@ -62,11 +66,11 @@ class CommitVectorStore:
 
     @property
     def _emb_path(self) -> Path:
-        return self.index_dir / f"{self.name}_embeddings.npy"
+        return self.index_dir / f"{self.embedding_cache_name}_embeddings.npy"
 
     @property
     def _emb_keys_path(self) -> Path:
-        return self.index_dir / f"{self.name}_embedding_keys.json"
+        return self.index_dir / f"{self.embedding_cache_name}_embedding_keys.json"
 
     # ---------- embedding cache ----------
     def _embed_commits(self, commits: List[Dict], use_cache: bool) -> np.ndarray:
@@ -79,12 +83,22 @@ class CommitVectorStore:
         keys = [f"{c['sha']}:{_text_hash(c['embedding_text'])}" for c in commits]
 
         cached: Dict[str, np.ndarray] = {}
-        if use_cache and self._emb_path.exists() and self._emb_keys_path.exists():
-            old_matrix = np.load(self._emb_path)
-            with open(self._emb_keys_path, "r", encoding="utf-8") as f:
-                old_keys = json.load(f)
-            if len(old_keys) == len(old_matrix):
-                cached = {k: old_matrix[i] for i, k in enumerate(old_keys)}
+        if use_cache:
+            # Read the shared cache, plus this store's own pre-CP6 cache file if one exists, so
+            # embeddings computed before the shared cache was introduced are not recomputed.
+            sources = [(self._emb_path, self._emb_keys_path)]
+            legacy = (self.index_dir / f"{self.name}_embeddings.npy",
+                      self.index_dir / f"{self.name}_embedding_keys.json")
+            if legacy[0] != self._emb_path:
+                sources.append(legacy)
+            for emb_path, keys_path in sources:
+                if emb_path.exists() and keys_path.exists():
+                    old_matrix = np.load(emb_path)
+                    with open(keys_path, "r", encoding="utf-8") as f:
+                        old_keys = json.load(f)
+                    if len(old_keys) == len(old_matrix):
+                        for i, k in enumerate(old_keys):
+                            cached.setdefault(k, old_matrix[i])
 
         missing = [i for i, k in enumerate(keys) if k not in cached]
         print(f"[faiss] {len(keys) - len(missing)} embeddings cached, {len(missing)} to embed")
@@ -97,9 +111,12 @@ class CommitVectorStore:
         matrix = np.stack([cached[k] for k in keys]).astype("float32")
 
         if use_cache:
-            np.save(self._emb_path, matrix)
+            # Save every vector we know about, not just this store's, so a shared cache keeps
+            # the commits of other stores (other windows, filtered/unfiltered variants).
+            all_keys = list(cached)
+            np.save(self._emb_path, np.stack([cached[k] for k in all_keys]).astype("float32"))
             with open(self._emb_keys_path, "w", encoding="utf-8") as f:
-                json.dump(keys, f)
+                json.dump(all_keys, f)
         return matrix
 
     # ---------- index construction ----------

@@ -1,0 +1,2086 @@
+{
+  "fastapi_large": {
+    "repo": "fastapi/fastapi",
+    "range": "0.95.0 -> 0.103.0",
+    "range_commits": 424,
+    "history_commits": 8134,
+    "num_milestones": 23,
+    "embedder": "hashing",
+    "window_size": 100,
+    "configs": {
+      "single_v1": {
+        "rolling": false,
+        "filter_version": "v1",
+        "kept_commits": 411,
+        "commits_in_context": 27,
+        "llm_calls": 1,
+        "max_window_context_chars": 63371,
+        "total_window_context_chars": 63371,
+        "milestones_covered": 3,
+        "milestones_total": 23,
+        "missed_ids": [
+          "add_support_for_openapi_examples_in_all_",
+          "add_support_for_disabling_the_separation",
+          "add_responsevalidationerror_printable_de",
+          "enable_pydantic_s_serialization_mode_for",
+          "replace_multhosturl_to_anyurl_for_compat",
+          "fix_json_schema_accepting_bools_as_valid",
+          "add_support_for_openapi_3_1_0",
+          "add_support_for_deque_objects_and_childr",
+          "allow_disabling_redirect_slashes_at_the_",
+          "add_support_for_dependencies_in_websocke",
+          "add_exception_handler_for_websocketreque",
+          "upgrade_and_fully_migrate_to_ruff_remove",
+          "update_internal_type_annotations_and_upg",
+          "simplify_asyncexitstackmiddleware_as_wit",
+          "fix_httpexception_header_type_annotation",
+          "fix_openapi_model_fields_int_validations",
+          "remove_media_type_from_orjsonresponse_as",
+          "instantiate_httpexception_only_when_need",
+          "update_create_cloned_field_to_use_a_glob",
+          "fix_using_annotated_in_routers_or_path_o"
+        ],
+        "relevant_commits_in_context": 1,
+        "context_precision": 0.037,
+        "by_milestone": [
+          {
+            "id": "add_support_for_openapi_examples_in_all_",
+            "version": "0.103.0",
+            "covered": false,
+            "position": 0.993
+          },
+          {
+            "id": "add_support_for_disabling_the_separation",
+            "version": "0.102.0",
+            "covered": false,
+            "position": 0.976
+          },
+          {
+            "id": "add_responsevalidationerror_printable_de",
+            "version": "0.101.1",
+            "covered": false,
+            "position": 0.934
+          },
+          {
+            "id": "enable_pydantic_s_serialization_mode_for",
+            "version": "0.101.0",
+            "covered": false,
+            "position": 0.827
+          },
+          {
+            "id": "replace_multhosturl_to_anyurl_for_compat",
+            "version": "0.100.1",
+            "covered": false,
+            "position": 0.686
+          },
+          {
+            "id": "pydantic_v2",
+            "version": "0.100.0",
+            "covered": true,
+            "position": 0.652
+          },
+          {
+            "id": "new_param_fields",
+            "version": "0.100.0",
+            "covered": true,
+            "position": 0.652
+          },
+          {
+            "id": "pydantic_settings",
+            "version": "0.100.0",
+            "covered": true,
+            "position": 0.652
+          },
+          {
+            "id": "fix_json_schema_accepting_bools_as_valid",
+            "version": "0.99.1",
+            "covered": false,
+            "position": 0.643
+          },
+          {
+            "id": "add_support_for_openapi_3_1_0",
+            "version": "0.99.0",
+            "covered": false,
+            "position": 0.629
+          },
+          {
+            "id": "add_support_for_deque_objects_and_childr",
+            "version": "0.99.0",
+            "covered": false,
+            "position": 0.619
+          },
+          {
+            "id": "allow_disabling_redirect_slashes_at_the_",
+            "version": "0.98.0",
+            "covered": false,
+            "position": 0.402
+          },
+          {
+            "id": "add_support_for_dependencies_in_websocke",
+            "version": "0.97.0",
+            "covered": false,
+            "position": 0.355
+          },
+          {
+            "id": "add_exception_handler_for_websocketreque",
+            "version": "0.97.0",
+            "covered": false,
+            "position": 0.35
+          },
+          {
+            "id": "upgrade_and_fully_migrate_to_ruff_remove",
+            "version": "0.97.0",
+            "covered": false,
+            "position": 0.378
+          },
+          {
+            "id": "update_internal_type_annotations_and_upg",
+            "version": "0.97.0",
+            "covered": false,
+            "position": 0.374
+          },
+          {
+            "id": "simplify_asyncexitstackmiddleware_as_wit",
+            "version": "0.97.0",
+            "covered": false,
+            "position": 0.364
+          },
+          {
+            "id": "fix_httpexception_header_type_annotation",
+            "version": "0.96.1",
+            "covered": false,
+            "position": 0.314
+          },
+          {
+            "id": "fix_openapi_model_fields_int_validations",
+            "version": "0.96.1",
+            "covered": false,
+            "position": 0.281
+          },
+          {
+            "id": "remove_media_type_from_orjsonresponse_as",
+            "version": "0.96.1",
+            "covered": false,
+            "position": 0.305
+          },
+          {
+            "id": "instantiate_httpexception_only_when_need",
+            "version": "0.96.1",
+            "covered": false,
+            "position": 0.291
+          },
+          {
+            "id": "update_create_cloned_field_to_use_a_glob",
+            "version": "0.96.0",
+            "covered": false,
+            "position": 0.222
+          },
+          {
+            "id": "fix_using_annotated_in_routers_or_path_o",
+            "version": "0.95.1",
+            "covered": false,
+            "position": 0.012
+          }
+        ],
+        "per_window": null,
+        "seconds": 0.3
+      },
+      "single_v2": {
+        "rolling": false,
+        "filter_version": "v2",
+        "kept_commits": 85,
+        "commits_in_context": 22,
+        "llm_calls": 1,
+        "max_window_context_chars": 41599,
+        "total_window_context_chars": 41599,
+        "milestones_covered": 8,
+        "milestones_total": 23,
+        "missed_ids": [
+          "add_support_for_disabling_the_separation",
+          "add_responsevalidationerror_printable_de",
+          "enable_pydantic_s_serialization_mode_for",
+          "replace_multhosturl_to_anyurl_for_compat",
+          "fix_json_schema_accepting_bools_as_valid",
+          "add_support_for_deque_objects_and_childr",
+          "allow_disabling_redirect_slashes_at_the_",
+          "add_support_for_dependencies_in_websocke",
+          "add_exception_handler_for_websocketreque",
+          "upgrade_and_fully_migrate_to_ruff_remove",
+          "update_internal_type_annotations_and_upg",
+          "simplify_asyncexitstackmiddleware_as_wit",
+          "fix_httpexception_header_type_annotation",
+          "fix_openapi_model_fields_int_validations",
+          "fix_using_annotated_in_routers_or_path_o"
+        ],
+        "relevant_commits_in_context": 6,
+        "context_precision": 0.273,
+        "by_milestone": [
+          {
+            "id": "add_support_for_openapi_examples_in_all_",
+            "version": "0.103.0",
+            "covered": true,
+            "position": 0.993
+          },
+          {
+            "id": "add_support_for_disabling_the_separation",
+            "version": "0.102.0",
+            "covered": false,
+            "position": 0.976
+          },
+          {
+            "id": "add_responsevalidationerror_printable_de",
+            "version": "0.101.1",
+            "covered": false,
+            "position": 0.934
+          },
+          {
+            "id": "enable_pydantic_s_serialization_mode_for",
+            "version": "0.101.0",
+            "covered": false,
+            "position": 0.827
+          },
+          {
+            "id": "replace_multhosturl_to_anyurl_for_compat",
+            "version": "0.100.1",
+            "covered": false,
+            "position": 0.686
+          },
+          {
+            "id": "pydantic_v2",
+            "version": "0.100.0",
+            "covered": true,
+            "position": 0.652
+          },
+          {
+            "id": "new_param_fields",
+            "version": "0.100.0",
+            "covered": true,
+            "position": 0.652
+          },
+          {
+            "id": "pydantic_settings",
+            "version": "0.100.0",
+            "covered": true,
+            "position": 0.652
+          },
+          {
+            "id": "fix_json_schema_accepting_bools_as_valid",
+            "version": "0.99.1",
+            "covered": false,
+            "position": 0.643
+          },
+          {
+            "id": "add_support_for_openapi_3_1_0",
+            "version": "0.99.0",
+            "covered": true,
+            "position": 0.629
+          },
+          {
+            "id": "add_support_for_deque_objects_and_childr",
+            "version": "0.99.0",
+            "covered": false,
+            "position": 0.619
+          },
+          {
+            "id": "allow_disabling_redirect_slashes_at_the_",
+            "version": "0.98.0",
+            "covered": false,
+            "position": 0.402
+          },
+          {
+            "id": "add_support_for_dependencies_in_websocke",
+            "version": "0.97.0",
+            "covered": false,
+            "position": 0.355
+          },
+          {
+            "id": "add_exception_handler_for_websocketreque",
+            "version": "0.97.0",
+            "covered": false,
+            "position": 0.35
+          },
+          {
+            "id": "upgrade_and_fully_migrate_to_ruff_remove",
+            "version": "0.97.0",
+            "covered": false,
+            "position": 0.378
+          },
+          {
+            "id": "update_internal_type_annotations_and_upg",
+            "version": "0.97.0",
+            "covered": false,
+            "position": 0.374
+          },
+          {
+            "id": "simplify_asyncexitstackmiddleware_as_wit",
+            "version": "0.97.0",
+            "covered": false,
+            "position": 0.364
+          },
+          {
+            "id": "fix_httpexception_header_type_annotation",
+            "version": "0.96.1",
+            "covered": false,
+            "position": 0.314
+          },
+          {
+            "id": "fix_openapi_model_fields_int_validations",
+            "version": "0.96.1",
+            "covered": false,
+            "position": 0.281
+          },
+          {
+            "id": "remove_media_type_from_orjsonresponse_as",
+            "version": "0.96.1",
+            "covered": true,
+            "position": 0.305
+          },
+          {
+            "id": "instantiate_httpexception_only_when_need",
+            "version": "0.96.1",
+            "covered": true,
+            "position": 0.291
+          },
+          {
+            "id": "update_create_cloned_field_to_use_a_glob",
+            "version": "0.96.0",
+            "covered": true,
+            "position": 0.222
+          },
+          {
+            "id": "fix_using_annotated_in_routers_or_path_o",
+            "version": "0.95.1",
+            "covered": false,
+            "position": 0.012
+          }
+        ],
+        "per_window": null,
+        "seconds": 0.1
+      },
+      "rolling_v1": {
+        "rolling": true,
+        "filter_version": "v1",
+        "kept_commits": 411,
+        "commits_in_context": 95,
+        "llm_calls": 4,
+        "max_window_context_chars": 68580,
+        "total_window_context_chars": 228490,
+        "milestones_covered": 9,
+        "milestones_total": 23,
+        "missed_ids": [
+          "add_support_for_disabling_the_separation",
+          "add_responsevalidationerror_printable_de",
+          "enable_pydantic_s_serialization_mode_for",
+          "replace_multhosturl_to_anyurl_for_compat",
+          "fix_json_schema_accepting_bools_as_valid",
+          "add_support_for_deque_objects_and_childr",
+          "allow_disabling_redirect_slashes_at_the_",
+          "add_support_for_dependencies_in_websocke",
+          "add_exception_handler_for_websocketreque",
+          "upgrade_and_fully_migrate_to_ruff_remove",
+          "update_internal_type_annotations_and_upg",
+          "fix_httpexception_header_type_annotation",
+          "fix_openapi_model_fields_int_validations",
+          "update_create_cloned_field_to_use_a_glob"
+        ],
+        "relevant_commits_in_context": 7,
+        "context_precision": 0.074,
+        "by_milestone": [
+          {
+            "id": "add_support_for_openapi_examples_in_all_",
+            "version": "0.103.0",
+            "covered": true,
+            "position": 0.993
+          },
+          {
+            "id": "add_support_for_disabling_the_separation",
+            "version": "0.102.0",
+            "covered": false,
+            "position": 0.976
+          },
+          {
+            "id": "add_responsevalidationerror_printable_de",
+            "version": "0.101.1",
+            "covered": false,
+            "position": 0.934
+          },
+          {
+            "id": "enable_pydantic_s_serialization_mode_for",
+            "version": "0.101.0",
+            "covered": false,
+            "position": 0.827
+          },
+          {
+            "id": "replace_multhosturl_to_anyurl_for_compat",
+            "version": "0.100.1",
+            "covered": false,
+            "position": 0.686
+          },
+          {
+            "id": "pydantic_v2",
+            "version": "0.100.0",
+            "covered": true,
+            "position": 0.652
+          },
+          {
+            "id": "new_param_fields",
+            "version": "0.100.0",
+            "covered": true,
+            "position": 0.652
+          },
+          {
+            "id": "pydantic_settings",
+            "version": "0.100.0",
+            "covered": true,
+            "position": 0.652
+          },
+          {
+            "id": "fix_json_schema_accepting_bools_as_valid",
+            "version": "0.99.1",
+            "covered": false,
+            "position": 0.643
+          },
+          {
+            "id": "add_support_for_openapi_3_1_0",
+            "version": "0.99.0",
+            "covered": true,
+            "position": 0.629
+          },
+          {
+            "id": "add_support_for_deque_objects_and_childr",
+            "version": "0.99.0",
+            "covered": false,
+            "position": 0.619
+          },
+          {
+            "id": "allow_disabling_redirect_slashes_at_the_",
+            "version": "0.98.0",
+            "covered": false,
+            "position": 0.402
+          },
+          {
+            "id": "add_support_for_dependencies_in_websocke",
+            "version": "0.97.0",
+            "covered": false,
+            "position": 0.355
+          },
+          {
+            "id": "add_exception_handler_for_websocketreque",
+            "version": "0.97.0",
+            "covered": false,
+            "position": 0.35
+          },
+          {
+            "id": "upgrade_and_fully_migrate_to_ruff_remove",
+            "version": "0.97.0",
+            "covered": false,
+            "position": 0.378
+          },
+          {
+            "id": "update_internal_type_annotations_and_upg",
+            "version": "0.97.0",
+            "covered": false,
+            "position": 0.374
+          },
+          {
+            "id": "simplify_asyncexitstackmiddleware_as_wit",
+            "version": "0.97.0",
+            "covered": true,
+            "position": 0.364
+          },
+          {
+            "id": "fix_httpexception_header_type_annotation",
+            "version": "0.96.1",
+            "covered": false,
+            "position": 0.314
+          },
+          {
+            "id": "fix_openapi_model_fields_int_validations",
+            "version": "0.96.1",
+            "covered": false,
+            "position": 0.281
+          },
+          {
+            "id": "remove_media_type_from_orjsonresponse_as",
+            "version": "0.96.1",
+            "covered": true,
+            "position": 0.305
+          },
+          {
+            "id": "instantiate_httpexception_only_when_need",
+            "version": "0.96.1",
+            "covered": true,
+            "position": 0.291
+          },
+          {
+            "id": "update_create_cloned_field_to_use_a_glob",
+            "version": "0.96.0",
+            "covered": false,
+            "position": 0.222
+          },
+          {
+            "id": "fix_using_annotated_in_routers_or_path_o",
+            "version": "0.95.1",
+            "covered": true,
+            "position": 0.012
+          }
+        ],
+        "per_window": [
+          {
+            "commits": 100,
+            "kept": 93,
+            "retrieved": 26,
+            "context_chars": 68580,
+            "covered": 1
+          },
+          {
+            "commits": 100,
+            "kept": 99,
+            "retrieved": 24,
+            "context_chars": 40426,
+            "covered": 3
+          },
+          {
+            "commits": 100,
+            "kept": 99,
+            "retrieved": 22,
+            "context_chars": 63918,
+            "covered": 4
+          },
+          {
+            "commits": 124,
+            "kept": 120,
+            "retrieved": 23,
+            "context_chars": 55566,
+            "covered": 1
+          }
+        ],
+        "seconds": 0.2
+      },
+      "rolling_v2": {
+        "rolling": true,
+        "filter_version": "v2",
+        "kept_commits": 91,
+        "commits_in_context": 56,
+        "llm_calls": 4,
+        "max_window_context_chars": 56587,
+        "total_window_context_chars": 155471,
+        "milestones_covered": 15,
+        "milestones_total": 23,
+        "missed_ids": [
+          "add_responsevalidationerror_printable_de",
+          "replace_multhosturl_to_anyurl_for_compat",
+          "add_support_for_deque_objects_and_childr",
+          "allow_disabling_redirect_slashes_at_the_",
+          "add_support_for_dependencies_in_websocke",
+          "update_internal_type_annotations_and_upg",
+          "fix_httpexception_header_type_annotation",
+          "fix_openapi_model_fields_int_validations"
+        ],
+        "relevant_commits_in_context": 13,
+        "context_precision": 0.232,
+        "by_milestone": [
+          {
+            "id": "add_support_for_openapi_examples_in_all_",
+            "version": "0.103.0",
+            "covered": true,
+            "position": 0.993
+          },
+          {
+            "id": "add_support_for_disabling_the_separation",
+            "version": "0.102.0",
+            "covered": true,
+            "position": 0.976
+          },
+          {
+            "id": "add_responsevalidationerror_printable_de",
+            "version": "0.101.1",
+            "covered": false,
+            "position": 0.934
+          },
+          {
+            "id": "enable_pydantic_s_serialization_mode_for",
+            "version": "0.101.0",
+            "covered": true,
+            "position": 0.827
+          },
+          {
+            "id": "replace_multhosturl_to_anyurl_for_compat",
+            "version": "0.100.1",
+            "covered": false,
+            "position": 0.686
+          },
+          {
+            "id": "pydantic_v2",
+            "version": "0.100.0",
+            "covered": true,
+            "position": 0.652
+          },
+          {
+            "id": "new_param_fields",
+            "version": "0.100.0",
+            "covered": true,
+            "position": 0.652
+          },
+          {
+            "id": "pydantic_settings",
+            "version": "0.100.0",
+            "covered": true,
+            "position": 0.652
+          },
+          {
+            "id": "fix_json_schema_accepting_bools_as_valid",
+            "version": "0.99.1",
+            "covered": true,
+            "position": 0.643
+          },
+          {
+            "id": "add_support_for_openapi_3_1_0",
+            "version": "0.99.0",
+            "covered": true,
+            "position": 0.629
+          },
+          {
+            "id": "add_support_for_deque_objects_and_childr",
+            "version": "0.99.0",
+            "covered": false,
+            "position": 0.619
+          },
+          {
+            "id": "allow_disabling_redirect_slashes_at_the_",
+            "version": "0.98.0",
+            "covered": false,
+            "position": 0.402
+          },
+          {
+            "id": "add_support_for_dependencies_in_websocke",
+            "version": "0.97.0",
+            "covered": false,
+            "position": 0.355
+          },
+          {
+            "id": "add_exception_handler_for_websocketreque",
+            "version": "0.97.0",
+            "covered": true,
+            "position": 0.35
+          },
+          {
+            "id": "upgrade_and_fully_migrate_to_ruff_remove",
+            "version": "0.97.0",
+            "covered": true,
+            "position": 0.378
+          },
+          {
+            "id": "update_internal_type_annotations_and_upg",
+            "version": "0.97.0",
+            "covered": false,
+            "position": 0.374
+          },
+          {
+            "id": "simplify_asyncexitstackmiddleware_as_wit",
+            "version": "0.97.0",
+            "covered": true,
+            "position": 0.364
+          },
+          {
+            "id": "fix_httpexception_header_type_annotation",
+            "version": "0.96.1",
+            "covered": false,
+            "position": 0.314
+          },
+          {
+            "id": "fix_openapi_model_fields_int_validations",
+            "version": "0.96.1",
+            "covered": false,
+            "position": 0.281
+          },
+          {
+            "id": "remove_media_type_from_orjsonresponse_as",
+            "version": "0.96.1",
+            "covered": true,
+            "position": 0.305
+          },
+          {
+            "id": "instantiate_httpexception_only_when_need",
+            "version": "0.96.1",
+            "covered": true,
+            "position": 0.291
+          },
+          {
+            "id": "update_create_cloned_field_to_use_a_glob",
+            "version": "0.96.0",
+            "covered": true,
+            "position": 0.222
+          },
+          {
+            "id": "fix_using_annotated_in_routers_or_path_o",
+            "version": "0.95.1",
+            "covered": true,
+            "position": 0.012
+          }
+        ],
+        "per_window": [
+          {
+            "commits": 100,
+            "kept": 13,
+            "retrieved": 11,
+            "context_chars": 23829,
+            "covered": 2
+          },
+          {
+            "commits": 100,
+            "kept": 26,
+            "retrieved": 16,
+            "context_chars": 27818,
+            "covered": 5
+          },
+          {
+            "commits": 100,
+            "kept": 25,
+            "retrieved": 15,
+            "context_chars": 56587,
+            "covered": 5
+          },
+          {
+            "commits": 124,
+            "kept": 27,
+            "retrieved": 14,
+            "context_chars": 47237,
+            "covered": 3
+          }
+        ],
+        "seconds": 0.1
+      }
+    }
+  },
+  "flask": {
+    "repo": "pallets/flask",
+    "range": "3.0.3 -> 3.1.0",
+    "range_commits": 118,
+    "history_commits": 5566,
+    "num_milestones": 10,
+    "embedder": "hashing",
+    "window_size": 100,
+    "configs": {
+      "single_v1": {
+        "rolling": false,
+        "filter_version": "v1",
+        "kept_commits": 70,
+        "commits_in_context": 21,
+        "llm_calls": 1,
+        "max_window_context_chars": 38212,
+        "total_window_context_chars": 38212,
+        "milestones_covered": 5,
+        "milestones_total": 10,
+        "missed_ids": [
+          "min_dependencies",
+          "resource_limits",
+          "partitioned_cookie",
+          "secret_key_rotation",
+          "trusted_hosts"
+        ],
+        "relevant_commits_in_context": 5,
+        "context_precision": 0.238,
+        "by_milestone": [
+          {
+            "id": "drop_py38",
+            "version": null,
+            "covered": true,
+            "position": 0.735
+          },
+          {
+            "id": "min_dependencies",
+            "version": null,
+            "covered": false,
+            "position": 0.769
+          },
+          {
+            "id": "automatic_options",
+            "version": null,
+            "covered": true,
+            "position": 0.342
+          },
+          {
+            "id": "open_resource_encoding",
+            "version": null,
+            "covered": true,
+            "position": 0.419
+          },
+          {
+            "id": "resource_limits",
+            "version": null,
+            "covered": false,
+            "position": 0.786
+          },
+          {
+            "id": "partitioned_cookie",
+            "version": null,
+            "covered": false,
+            "position": 0.803
+          },
+          {
+            "id": "env_file_precedence",
+            "version": null,
+            "covered": true,
+            "position": 0.872
+          },
+          {
+            "id": "secret_key_rotation",
+            "version": null,
+            "covered": false,
+            "position": 0.889
+          },
+          {
+            "id": "server_name_matching",
+            "version": null,
+            "covered": true,
+            "position": 0.923
+          },
+          {
+            "id": "trusted_hosts",
+            "version": null,
+            "covered": false,
+            "position": 0.94
+          }
+        ],
+        "per_window": null,
+        "seconds": 0.0
+      },
+      "single_v2": {
+        "rolling": false,
+        "filter_version": "v2",
+        "kept_commits": 64,
+        "commits_in_context": 21,
+        "llm_calls": 1,
+        "max_window_context_chars": 42310,
+        "total_window_context_chars": 42310,
+        "milestones_covered": 6,
+        "milestones_total": 10,
+        "missed_ids": [
+          "min_dependencies",
+          "resource_limits",
+          "partitioned_cookie",
+          "trusted_hosts"
+        ],
+        "relevant_commits_in_context": 6,
+        "context_precision": 0.286,
+        "by_milestone": [
+          {
+            "id": "drop_py38",
+            "version": null,
+            "covered": true,
+            "position": 0.735
+          },
+          {
+            "id": "min_dependencies",
+            "version": null,
+            "covered": false,
+            "position": 0.769
+          },
+          {
+            "id": "automatic_options",
+            "version": null,
+            "covered": true,
+            "position": 0.342
+          },
+          {
+            "id": "open_resource_encoding",
+            "version": null,
+            "covered": true,
+            "position": 0.419
+          },
+          {
+            "id": "resource_limits",
+            "version": null,
+            "covered": false,
+            "position": 0.786
+          },
+          {
+            "id": "partitioned_cookie",
+            "version": null,
+            "covered": false,
+            "position": 0.803
+          },
+          {
+            "id": "env_file_precedence",
+            "version": null,
+            "covered": true,
+            "position": 0.872
+          },
+          {
+            "id": "secret_key_rotation",
+            "version": null,
+            "covered": true,
+            "position": 0.889
+          },
+          {
+            "id": "server_name_matching",
+            "version": null,
+            "covered": true,
+            "position": 0.923
+          },
+          {
+            "id": "trusted_hosts",
+            "version": null,
+            "covered": false,
+            "position": 0.94
+          }
+        ],
+        "per_window": null,
+        "seconds": 0.0
+      },
+      "rolling_v1": {
+        "rolling": true,
+        "filter_version": "v1",
+        "kept_commits": 70,
+        "commits_in_context": 21,
+        "llm_calls": 1,
+        "max_window_context_chars": 38212,
+        "total_window_context_chars": 38212,
+        "milestones_covered": 5,
+        "milestones_total": 10,
+        "missed_ids": [
+          "min_dependencies",
+          "resource_limits",
+          "partitioned_cookie",
+          "secret_key_rotation",
+          "trusted_hosts"
+        ],
+        "relevant_commits_in_context": 5,
+        "context_precision": 0.238,
+        "by_milestone": [
+          {
+            "id": "drop_py38",
+            "version": null,
+            "covered": true,
+            "position": 0.735
+          },
+          {
+            "id": "min_dependencies",
+            "version": null,
+            "covered": false,
+            "position": 0.769
+          },
+          {
+            "id": "automatic_options",
+            "version": null,
+            "covered": true,
+            "position": 0.342
+          },
+          {
+            "id": "open_resource_encoding",
+            "version": null,
+            "covered": true,
+            "position": 0.419
+          },
+          {
+            "id": "resource_limits",
+            "version": null,
+            "covered": false,
+            "position": 0.786
+          },
+          {
+            "id": "partitioned_cookie",
+            "version": null,
+            "covered": false,
+            "position": 0.803
+          },
+          {
+            "id": "env_file_precedence",
+            "version": null,
+            "covered": true,
+            "position": 0.872
+          },
+          {
+            "id": "secret_key_rotation",
+            "version": null,
+            "covered": false,
+            "position": 0.889
+          },
+          {
+            "id": "server_name_matching",
+            "version": null,
+            "covered": true,
+            "position": 0.923
+          },
+          {
+            "id": "trusted_hosts",
+            "version": null,
+            "covered": false,
+            "position": 0.94
+          }
+        ],
+        "per_window": [
+          {
+            "commits": 118,
+            "kept": 70,
+            "retrieved": 21,
+            "context_chars": 38212,
+            "covered": 5
+          }
+        ],
+        "seconds": 0.0
+      },
+      "rolling_v2": {
+        "rolling": true,
+        "filter_version": "v2",
+        "kept_commits": 64,
+        "commits_in_context": 21,
+        "llm_calls": 1,
+        "max_window_context_chars": 42310,
+        "total_window_context_chars": 42310,
+        "milestones_covered": 6,
+        "milestones_total": 10,
+        "missed_ids": [
+          "min_dependencies",
+          "resource_limits",
+          "partitioned_cookie",
+          "trusted_hosts"
+        ],
+        "relevant_commits_in_context": 6,
+        "context_precision": 0.286,
+        "by_milestone": [
+          {
+            "id": "drop_py38",
+            "version": null,
+            "covered": true,
+            "position": 0.735
+          },
+          {
+            "id": "min_dependencies",
+            "version": null,
+            "covered": false,
+            "position": 0.769
+          },
+          {
+            "id": "automatic_options",
+            "version": null,
+            "covered": true,
+            "position": 0.342
+          },
+          {
+            "id": "open_resource_encoding",
+            "version": null,
+            "covered": true,
+            "position": 0.419
+          },
+          {
+            "id": "resource_limits",
+            "version": null,
+            "covered": false,
+            "position": 0.786
+          },
+          {
+            "id": "partitioned_cookie",
+            "version": null,
+            "covered": false,
+            "position": 0.803
+          },
+          {
+            "id": "env_file_precedence",
+            "version": null,
+            "covered": true,
+            "position": 0.872
+          },
+          {
+            "id": "secret_key_rotation",
+            "version": null,
+            "covered": true,
+            "position": 0.889
+          },
+          {
+            "id": "server_name_matching",
+            "version": null,
+            "covered": true,
+            "position": 0.923
+          },
+          {
+            "id": "trusted_hosts",
+            "version": null,
+            "covered": false,
+            "position": 0.94
+          }
+        ],
+        "per_window": [
+          {
+            "commits": 118,
+            "kept": 64,
+            "retrieved": 21,
+            "context_chars": 42310,
+            "covered": 6
+          }
+        ],
+        "seconds": 0.0
+      }
+    }
+  },
+  "fastapi": {
+    "repo": "fastapi/fastapi",
+    "range": "0.99.0 -> 0.103.0",
+    "range_commits": 155,
+    "history_commits": 8134,
+    "num_milestones": 9,
+    "embedder": "hashing",
+    "window_size": 100,
+    "configs": {
+      "single_v1": {
+        "rolling": false,
+        "filter_version": "v1",
+        "kept_commits": 151,
+        "commits_in_context": 23,
+        "llm_calls": 1,
+        "max_window_context_chars": 50162,
+        "total_window_context_chars": 50162,
+        "milestones_covered": 4,
+        "milestones_total": 9,
+        "missed_ids": [
+          "separate_io_schemas",
+          "response_validation_error_details",
+          "serialization_mode",
+          "anyurl_compat",
+          "json_schema_bools"
+        ],
+        "relevant_commits_in_context": 2,
+        "context_precision": 0.087,
+        "by_milestone": [
+          {
+            "id": "openapi_examples",
+            "version": null,
+            "covered": true,
+            "position": 0.981
+          },
+          {
+            "id": "separate_io_schemas",
+            "version": null,
+            "covered": false,
+            "position": 0.935
+          },
+          {
+            "id": "response_validation_error_details",
+            "version": null,
+            "covered": false,
+            "position": 0.818
+          },
+          {
+            "id": "serialization_mode",
+            "version": null,
+            "covered": false,
+            "position": 0.526
+          },
+          {
+            "id": "anyurl_compat",
+            "version": null,
+            "covered": false,
+            "position": 0.136
+          },
+          {
+            "id": "pydantic_v2",
+            "version": null,
+            "covered": true,
+            "position": 0.045
+          },
+          {
+            "id": "new_param_fields",
+            "version": null,
+            "covered": true,
+            "position": 0.045
+          },
+          {
+            "id": "pydantic_settings",
+            "version": null,
+            "covered": true,
+            "position": 0.045
+          },
+          {
+            "id": "json_schema_bools",
+            "version": null,
+            "covered": false,
+            "position": 0.019
+          }
+        ],
+        "per_window": null,
+        "seconds": 0.0
+      },
+      "single_v2": {
+        "rolling": false,
+        "filter_version": "v2",
+        "kept_commits": 36,
+        "commits_in_context": 18,
+        "llm_calls": 1,
+        "max_window_context_chars": 61012,
+        "total_window_context_chars": 61012,
+        "milestones_covered": 7,
+        "milestones_total": 9,
+        "missed_ids": [
+          "response_validation_error_details",
+          "anyurl_compat"
+        ],
+        "relevant_commits_in_context": 5,
+        "context_precision": 0.278,
+        "by_milestone": [
+          {
+            "id": "openapi_examples",
+            "version": null,
+            "covered": true,
+            "position": 0.981
+          },
+          {
+            "id": "separate_io_schemas",
+            "version": null,
+            "covered": true,
+            "position": 0.935
+          },
+          {
+            "id": "response_validation_error_details",
+            "version": null,
+            "covered": false,
+            "position": 0.818
+          },
+          {
+            "id": "serialization_mode",
+            "version": null,
+            "covered": true,
+            "position": 0.526
+          },
+          {
+            "id": "anyurl_compat",
+            "version": null,
+            "covered": false,
+            "position": 0.136
+          },
+          {
+            "id": "pydantic_v2",
+            "version": null,
+            "covered": true,
+            "position": 0.045
+          },
+          {
+            "id": "new_param_fields",
+            "version": null,
+            "covered": true,
+            "position": 0.045
+          },
+          {
+            "id": "pydantic_settings",
+            "version": null,
+            "covered": true,
+            "position": 0.045
+          },
+          {
+            "id": "json_schema_bools",
+            "version": null,
+            "covered": true,
+            "position": 0.019
+          }
+        ],
+        "per_window": null,
+        "seconds": 0.0
+      },
+      "rolling_v1": {
+        "rolling": true,
+        "filter_version": "v1",
+        "kept_commits": 151,
+        "commits_in_context": 40,
+        "llm_calls": 2,
+        "max_window_context_chars": 60517,
+        "total_window_context_chars": 102634,
+        "milestones_covered": 5,
+        "milestones_total": 9,
+        "missed_ids": [
+          "response_validation_error_details",
+          "serialization_mode",
+          "anyurl_compat",
+          "json_schema_bools"
+        ],
+        "relevant_commits_in_context": 3,
+        "context_precision": 0.075,
+        "by_milestone": [
+          {
+            "id": "openapi_examples",
+            "version": null,
+            "covered": true,
+            "position": 0.981
+          },
+          {
+            "id": "separate_io_schemas",
+            "version": null,
+            "covered": true,
+            "position": 0.935
+          },
+          {
+            "id": "response_validation_error_details",
+            "version": null,
+            "covered": false,
+            "position": 0.818
+          },
+          {
+            "id": "serialization_mode",
+            "version": null,
+            "covered": false,
+            "position": 0.526
+          },
+          {
+            "id": "anyurl_compat",
+            "version": null,
+            "covered": false,
+            "position": 0.136
+          },
+          {
+            "id": "pydantic_v2",
+            "version": null,
+            "covered": true,
+            "position": 0.045
+          },
+          {
+            "id": "new_param_fields",
+            "version": null,
+            "covered": true,
+            "position": 0.045
+          },
+          {
+            "id": "pydantic_settings",
+            "version": null,
+            "covered": true,
+            "position": 0.045
+          },
+          {
+            "id": "json_schema_bools",
+            "version": null,
+            "covered": false,
+            "position": 0.019
+          }
+        ],
+        "per_window": [
+          {
+            "commits": 100,
+            "kept": 98,
+            "retrieved": 20,
+            "context_chars": 42117,
+            "covered": 3
+          },
+          {
+            "commits": 55,
+            "kept": 53,
+            "retrieved": 20,
+            "context_chars": 60517,
+            "covered": 2
+          }
+        ],
+        "seconds": 0.1
+      },
+      "rolling_v2": {
+        "rolling": true,
+        "filter_version": "v2",
+        "kept_commits": 38,
+        "commits_in_context": 27,
+        "llm_calls": 2,
+        "max_window_context_chars": 39477,
+        "total_window_context_chars": 76580,
+        "milestones_covered": 8,
+        "milestones_total": 9,
+        "missed_ids": [
+          "anyurl_compat"
+        ],
+        "relevant_commits_in_context": 6,
+        "context_precision": 0.222,
+        "by_milestone": [
+          {
+            "id": "openapi_examples",
+            "version": null,
+            "covered": true,
+            "position": 0.981
+          },
+          {
+            "id": "separate_io_schemas",
+            "version": null,
+            "covered": true,
+            "position": 0.935
+          },
+          {
+            "id": "response_validation_error_details",
+            "version": null,
+            "covered": true,
+            "position": 0.818
+          },
+          {
+            "id": "serialization_mode",
+            "version": null,
+            "covered": true,
+            "position": 0.526
+          },
+          {
+            "id": "anyurl_compat",
+            "version": null,
+            "covered": false,
+            "position": 0.136
+          },
+          {
+            "id": "pydantic_v2",
+            "version": null,
+            "covered": true,
+            "position": 0.045
+          },
+          {
+            "id": "new_param_fields",
+            "version": null,
+            "covered": true,
+            "position": 0.045
+          },
+          {
+            "id": "pydantic_settings",
+            "version": null,
+            "covered": true,
+            "position": 0.045
+          },
+          {
+            "id": "json_schema_bools",
+            "version": null,
+            "covered": true,
+            "position": 0.019
+          }
+        ],
+        "per_window": [
+          {
+            "commits": 100,
+            "kept": 26,
+            "retrieved": 17,
+            "context_chars": 39477,
+            "covered": 5
+          },
+          {
+            "commits": 55,
+            "kept": 12,
+            "retrieved": 10,
+            "context_chars": 37103,
+            "covered": 3
+          }
+        ],
+        "seconds": 0.1
+      }
+    }
+  },
+  "requests": {
+    "repo": "psf/requests",
+    "range": "v2.31.0 -> v2.32.0",
+    "range_commits": 129,
+    "history_commits": 6497,
+    "num_milestones": 10,
+    "embedder": "hashing",
+    "window_size": 100,
+    "configs": {
+      "single_v1": {
+        "rolling": false,
+        "filter_version": "v1",
+        "kept_commits": 81,
+        "commits_in_context": 23,
+        "llm_calls": 1,
+        "max_window_context_chars": 27649,
+        "total_window_context_chars": 27649,
+        "milestones_covered": 3,
+        "milestones_total": 10,
+        "missed_ids": [
+          "verify_false_pool",
+          "optional_chardet",
+          "jsondecodeerror_pickle",
+          "leading_path_separator",
+          "pypy_versions",
+          "drop_python_37",
+          "src_layout"
+        ],
+        "relevant_commits_in_context": 3,
+        "context_precision": 0.13,
+        "by_milestone": [
+          {
+            "id": "verify_false_pool",
+            "version": null,
+            "covered": false,
+            "position": 0.836
+          },
+          {
+            "id": "ssl_context_reuse",
+            "version": null,
+            "covered": true,
+            "position": 0.992
+          },
+          {
+            "id": "optional_chardet",
+            "version": null,
+            "covered": false,
+            "position": 0.977
+          },
+          {
+            "id": "emoji_content_length",
+            "version": null,
+            "covered": true,
+            "position": 0.43
+          },
+          {
+            "id": "jsondecodeerror_pickle",
+            "version": null,
+            "covered": false,
+            "position": 0.656
+          },
+          {
+            "id": "leading_path_separator",
+            "version": null,
+            "covered": false,
+            "position": 0.75
+          },
+          {
+            "id": "python_312",
+            "version": null,
+            "covered": true,
+            "position": 0.172
+          },
+          {
+            "id": "pypy_versions",
+            "version": null,
+            "covered": false,
+            "position": 0.703
+          },
+          {
+            "id": "drop_python_37",
+            "version": null,
+            "covered": false,
+            "position": 0.727
+          },
+          {
+            "id": "src_layout",
+            "version": null,
+            "covered": false,
+            "position": 0.18
+          }
+        ],
+        "per_window": null,
+        "seconds": 0.0
+      },
+      "single_v2": {
+        "rolling": false,
+        "filter_version": "v2",
+        "kept_commits": 61,
+        "commits_in_context": 20,
+        "llm_calls": 1,
+        "max_window_context_chars": 23774,
+        "total_window_context_chars": 23774,
+        "milestones_covered": 3,
+        "milestones_total": 10,
+        "missed_ids": [
+          "verify_false_pool",
+          "optional_chardet",
+          "jsondecodeerror_pickle",
+          "leading_path_separator",
+          "pypy_versions",
+          "drop_python_37",
+          "src_layout"
+        ],
+        "relevant_commits_in_context": 3,
+        "context_precision": 0.15,
+        "by_milestone": [
+          {
+            "id": "verify_false_pool",
+            "version": null,
+            "covered": false,
+            "position": 0.836
+          },
+          {
+            "id": "ssl_context_reuse",
+            "version": null,
+            "covered": true,
+            "position": 0.992
+          },
+          {
+            "id": "optional_chardet",
+            "version": null,
+            "covered": false,
+            "position": 0.977
+          },
+          {
+            "id": "emoji_content_length",
+            "version": null,
+            "covered": true,
+            "position": 0.43
+          },
+          {
+            "id": "jsondecodeerror_pickle",
+            "version": null,
+            "covered": false,
+            "position": 0.656
+          },
+          {
+            "id": "leading_path_separator",
+            "version": null,
+            "covered": false,
+            "position": 0.75
+          },
+          {
+            "id": "python_312",
+            "version": null,
+            "covered": true,
+            "position": 0.172
+          },
+          {
+            "id": "pypy_versions",
+            "version": null,
+            "covered": false,
+            "position": 0.703
+          },
+          {
+            "id": "drop_python_37",
+            "version": null,
+            "covered": false,
+            "position": 0.727
+          },
+          {
+            "id": "src_layout",
+            "version": null,
+            "covered": false,
+            "position": 0.18
+          }
+        ],
+        "per_window": null,
+        "seconds": 0.0
+      },
+      "rolling_v1": {
+        "rolling": true,
+        "filter_version": "v1",
+        "kept_commits": 81,
+        "commits_in_context": 37,
+        "llm_calls": 2,
+        "max_window_context_chars": 24214,
+        "total_window_context_chars": 47765,
+        "milestones_covered": 4,
+        "milestones_total": 10,
+        "missed_ids": [
+          "verify_false_pool",
+          "jsondecodeerror_pickle",
+          "leading_path_separator",
+          "pypy_versions",
+          "drop_python_37",
+          "src_layout"
+        ],
+        "relevant_commits_in_context": 4,
+        "context_precision": 0.108,
+        "by_milestone": [
+          {
+            "id": "verify_false_pool",
+            "version": null,
+            "covered": false,
+            "position": 0.836
+          },
+          {
+            "id": "ssl_context_reuse",
+            "version": null,
+            "covered": true,
+            "position": 0.992
+          },
+          {
+            "id": "optional_chardet",
+            "version": null,
+            "covered": true,
+            "position": 0.977
+          },
+          {
+            "id": "emoji_content_length",
+            "version": null,
+            "covered": true,
+            "position": 0.43
+          },
+          {
+            "id": "jsondecodeerror_pickle",
+            "version": null,
+            "covered": false,
+            "position": 0.656
+          },
+          {
+            "id": "leading_path_separator",
+            "version": null,
+            "covered": false,
+            "position": 0.75
+          },
+          {
+            "id": "python_312",
+            "version": null,
+            "covered": true,
+            "position": 0.172
+          },
+          {
+            "id": "pypy_versions",
+            "version": null,
+            "covered": false,
+            "position": 0.703
+          },
+          {
+            "id": "drop_python_37",
+            "version": null,
+            "covered": false,
+            "position": 0.727
+          },
+          {
+            "id": "src_layout",
+            "version": null,
+            "covered": false,
+            "position": 0.18
+          }
+        ],
+        "per_window": [
+          {
+            "commits": 100,
+            "kept": 63,
+            "retrieved": 22,
+            "context_chars": 24214,
+            "covered": 2
+          },
+          {
+            "commits": 29,
+            "kept": 18,
+            "retrieved": 15,
+            "context_chars": 23551,
+            "covered": 2
+          }
+        ],
+        "seconds": 0.0
+      },
+      "rolling_v2": {
+        "rolling": true,
+        "filter_version": "v2",
+        "kept_commits": 63,
+        "commits_in_context": 32,
+        "llm_calls": 2,
+        "max_window_context_chars": 24315,
+        "total_window_context_chars": 44508,
+        "milestones_covered": 6,
+        "milestones_total": 10,
+        "missed_ids": [
+          "jsondecodeerror_pickle",
+          "pypy_versions",
+          "drop_python_37",
+          "src_layout"
+        ],
+        "relevant_commits_in_context": 6,
+        "context_precision": 0.188,
+        "by_milestone": [
+          {
+            "id": "verify_false_pool",
+            "version": null,
+            "covered": true,
+            "position": 0.836
+          },
+          {
+            "id": "ssl_context_reuse",
+            "version": null,
+            "covered": true,
+            "position": 0.992
+          },
+          {
+            "id": "optional_chardet",
+            "version": null,
+            "covered": true,
+            "position": 0.977
+          },
+          {
+            "id": "emoji_content_length",
+            "version": null,
+            "covered": true,
+            "position": 0.43
+          },
+          {
+            "id": "jsondecodeerror_pickle",
+            "version": null,
+            "covered": false,
+            "position": 0.656
+          },
+          {
+            "id": "leading_path_separator",
+            "version": null,
+            "covered": true,
+            "position": 0.75
+          },
+          {
+            "id": "python_312",
+            "version": null,
+            "covered": true,
+            "position": 0.172
+          },
+          {
+            "id": "pypy_versions",
+            "version": null,
+            "covered": false,
+            "position": 0.703
+          },
+          {
+            "id": "drop_python_37",
+            "version": null,
+            "covered": false,
+            "position": 0.727
+          },
+          {
+            "id": "src_layout",
+            "version": null,
+            "covered": false,
+            "position": 0.18
+          }
+        ],
+        "per_window": [
+          {
+            "commits": 100,
+            "kept": 49,
+            "retrieved": 20,
+            "context_chars": 20193,
+            "covered": 3
+          },
+          {
+            "commits": 29,
+            "kept": 14,
+            "retrieved": 12,
+            "context_chars": 24315,
+            "covered": 3
+          }
+        ],
+        "seconds": 0.0
+      }
+    }
+  },
+  "tqdm": {
+    "repo": "tqdm/tqdm",
+    "range": "v2.0.0 -> v3.1.4",
+    "range_commits": 96,
+    "history_commits": 2132,
+    "num_milestones": 6,
+    "embedder": "hashing",
+    "window_size": 100,
+    "configs": {
+      "single_v1": {
+        "rolling": false,
+        "filter_version": "v1",
+        "kept_commits": 70,
+        "commits_in_context": 21,
+        "llm_calls": 1,
+        "max_window_context_chars": 41286,
+        "total_window_context_chars": 41286,
+        "milestones_covered": 6,
+        "milestones_total": 6,
+        "missed_ids": [],
+        "relevant_commits_in_context": 8,
+        "context_precision": 0.381,
+        "by_milestone": [
+          {
+            "id": "dynamic_resize",
+            "version": null,
+            "covered": true,
+            "position": 0.232
+          },
+          {
+            "id": "setup_make",
+            "version": null,
+            "covered": true,
+            "position": 0.053
+          },
+          {
+            "id": "smoothing",
+            "version": null,
+            "covered": true,
+            "position": 0.558
+          },
+          {
+            "id": "maxinterval",
+            "version": null,
+            "covered": true,
+            "position": 0.895
+          },
+          {
+            "id": "gui_abstraction",
+            "version": null,
+            "covered": true,
+            "position": 0.684
+          },
+          {
+            "id": "perf_test",
+            "version": null,
+            "covered": true,
+            "position": 0.758
+          }
+        ],
+        "per_window": null,
+        "seconds": 0.0
+      },
+      "single_v2": {
+        "rolling": false,
+        "filter_version": "v2",
+        "kept_commits": 65,
+        "commits_in_context": 21,
+        "llm_calls": 1,
+        "max_window_context_chars": 38277,
+        "total_window_context_chars": 38277,
+        "milestones_covered": 6,
+        "milestones_total": 6,
+        "missed_ids": [],
+        "relevant_commits_in_context": 10,
+        "context_precision": 0.476,
+        "by_milestone": [
+          {
+            "id": "dynamic_resize",
+            "version": null,
+            "covered": true,
+            "position": 0.232
+          },
+          {
+            "id": "setup_make",
+            "version": null,
+            "covered": true,
+            "position": 0.053
+          },
+          {
+            "id": "smoothing",
+            "version": null,
+            "covered": true,
+            "position": 0.558
+          },
+          {
+            "id": "maxinterval",
+            "version": null,
+            "covered": true,
+            "position": 0.895
+          },
+          {
+            "id": "gui_abstraction",
+            "version": null,
+            "covered": true,
+            "position": 0.684
+          },
+          {
+            "id": "perf_test",
+            "version": null,
+            "covered": true,
+            "position": 0.758
+          }
+        ],
+        "per_window": null,
+        "seconds": 0.0
+      },
+      "rolling_v1": {
+        "rolling": true,
+        "filter_version": "v1",
+        "kept_commits": 70,
+        "commits_in_context": 21,
+        "llm_calls": 1,
+        "max_window_context_chars": 41286,
+        "total_window_context_chars": 41286,
+        "milestones_covered": 6,
+        "milestones_total": 6,
+        "missed_ids": [],
+        "relevant_commits_in_context": 8,
+        "context_precision": 0.381,
+        "by_milestone": [
+          {
+            "id": "dynamic_resize",
+            "version": null,
+            "covered": true,
+            "position": 0.232
+          },
+          {
+            "id": "setup_make",
+            "version": null,
+            "covered": true,
+            "position": 0.053
+          },
+          {
+            "id": "smoothing",
+            "version": null,
+            "covered": true,
+            "position": 0.558
+          },
+          {
+            "id": "maxinterval",
+            "version": null,
+            "covered": true,
+            "position": 0.895
+          },
+          {
+            "id": "gui_abstraction",
+            "version": null,
+            "covered": true,
+            "position": 0.684
+          },
+          {
+            "id": "perf_test",
+            "version": null,
+            "covered": true,
+            "position": 0.758
+          }
+        ],
+        "per_window": [
+          {
+            "commits": 96,
+            "kept": 70,
+            "retrieved": 21,
+            "context_chars": 41286,
+            "covered": 6
+          }
+        ],
+        "seconds": 0.0
+      },
+      "rolling_v2": {
+        "rolling": true,
+        "filter_version": "v2",
+        "kept_commits": 65,
+        "commits_in_context": 21,
+        "llm_calls": 1,
+        "max_window_context_chars": 38277,
+        "total_window_context_chars": 38277,
+        "milestones_covered": 6,
+        "milestones_total": 6,
+        "missed_ids": [],
+        "relevant_commits_in_context": 10,
+        "context_precision": 0.476,
+        "by_milestone": [
+          {
+            "id": "dynamic_resize",
+            "version": null,
+            "covered": true,
+            "position": 0.232
+          },
+          {
+            "id": "setup_make",
+            "version": null,
+            "covered": true,
+            "position": 0.053
+          },
+          {
+            "id": "smoothing",
+            "version": null,
+            "covered": true,
+            "position": 0.558
+          },
+          {
+            "id": "maxinterval",
+            "version": null,
+            "covered": true,
+            "position": 0.895
+          },
+          {
+            "id": "gui_abstraction",
+            "version": null,
+            "covered": true,
+            "position": 0.684
+          },
+          {
+            "id": "perf_test",
+            "version": null,
+            "covered": true,
+            "position": 0.758
+          }
+        ],
+        "per_window": [
+          {
+            "commits": 96,
+            "kept": 65,
+            "retrieved": 21,
+            "context_chars": 38277,
+            "covered": 6
+          }
+        ],
+        "seconds": 0.0
+      }
+    }
+  }
+}

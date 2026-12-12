@@ -1,0 +1,192 @@
+{
+ "_description": "Retrieval ground truth for the CP6 rolling-window benchmark: fastapi/fastapi 0.95.0 (d666ccb) -> 0.103.0 (415eb14), 424 commits. Every Features, Fixes and code-Refactors item in the official release notes (docs/en/docs/release-notes.md at tag 0.103.0) for 0.95.1-0.103.0 is mapped to the squash commit whose subject ends with the item's PR number (extracted by script, then checked by hand). Typo-only and test-only refactors are excluded. 0.100.0 lists a single umbrella PR (#9816), so its three milestones are taken from fastapi_099_103_retrieval_labels.json. Docs, translations, sponsors and dependency bumps are not milestones.",
+ "repo": "fastapi/fastapi",
+ "newest_sha": "415eb1405a5bc93a32e14c15d690517c95d26743",
+ "oldest_sha": "d666ccb62216e45ca78643b52c235ba0d2c53986",
+ "milestones": [
+  {
+   "id": "add_support_for_openapi_examples_in_all_",
+   "version": "0.103.0",
+   "query": "Add support for `openapi_examples` in all FastAPI parameters",
+   "relevant": [
+    "1b714b3"
+   ]
+  },
+  {
+   "id": "add_support_for_disabling_the_separation",
+   "version": "0.102.0",
+   "query": "Add support for disabling the separation of input and output JSON Schemas in OpenAPI with Pydantic v2 with `separate_input_output_schemas=False`",
+   "relevant": [
+    "ea43f22"
+   ]
+  },
+  {
+   "id": "add_responsevalidationerror_printable_de",
+   "version": "0.101.1",
+   "query": "Add `ResponseValidationError` printable details, to show up in server error logs",
+   "relevant": [
+    "5e8f7f1"
+   ]
+  },
+  {
+   "id": "enable_pydantic_s_serialization_mode_for",
+   "version": "0.101.0",
+   "query": "Enable Pydantic's serialization mode for responses, add support for Pydantic's `computed_field`, better OpenAPI for response models, proper required attributes, better generated clients",
+   "relevant": [
+    "19a2c3b"
+   ]
+  },
+  {
+   "id": "replace_multhosturl_to_anyurl_for_compat",
+   "version": "0.100.1",
+   "query": "Replace `MultHostUrl` to `AnyUrl` for compatibility with older versions of Pydantic v1",
+   "relevant": [
+    "6c99e90"
+   ]
+  },
+  {
+   "id": "pydantic_v2",
+   "query": "Add support for Pydantic v2 while keeping Pydantic v1 support",
+   "relevant": [
+    "0976185"
+   ],
+   "version": "0.100.0"
+  },
+  {
+   "id": "new_param_fields",
+   "query": "New Pydantic Field parameters for Query, Path, Body; regex deprecated in favour of pattern",
+   "relevant": [
+    "0976185"
+   ],
+   "version": "0.100.0"
+  },
+  {
+   "id": "pydantic_settings",
+   "query": "Settings moved to pydantic-settings package, fastapi[all] includes pydantic-settings and pydantic-extra-types",
+   "relevant": [
+    "0976185"
+   ],
+   "version": "0.100.0"
+  },
+  {
+   "id": "fix_json_schema_accepting_bools_as_valid",
+   "version": "0.99.1",
+   "query": "Fix JSON Schema accepting bools as valid JSON Schemas, e.g. `additionalProperties: false`",
+   "relevant": [
+    "07e1dea"
+   ]
+  },
+  {
+   "id": "add_support_for_openapi_3_1_0",
+   "version": "0.99.0",
+   "query": "Add support for OpenAPI 3.1.0",
+   "relevant": [
+    "7dad5a8"
+   ]
+  },
+  {
+   "id": "add_support_for_deque_objects_and_childr",
+   "version": "0.99.0",
+   "query": "Add support for `deque` objects and children in `jsonable_encoder`",
+   "relevant": [
+    "1f21b16"
+   ]
+  },
+  {
+   "id": "allow_disabling_redirect_slashes_at_the_",
+   "version": "0.98.0",
+   "query": "Allow disabling `redirect_slashes` at the FastAPI app level",
+   "relevant": [
+    "e94c13c"
+   ]
+  },
+  {
+   "id": "add_support_for_dependencies_in_websocke",
+   "version": "0.97.0",
+   "query": "Add support for `dependencies` in WebSocket routes",
+   "relevant": [
+    "d8b8f21"
+   ]
+  },
+  {
+   "id": "add_exception_handler_for_websocketreque",
+   "version": "0.97.0",
+   "query": "Add exception handler for `WebSocketRequestValidationError` (which also allows to override it)",
+   "relevant": [
+    "ab03f22"
+   ]
+  },
+  {
+   "id": "upgrade_and_fully_migrate_to_ruff_remove",
+   "version": "0.97.0",
+   "query": "Upgrade and fully migrate to Ruff, remove isort, includes a couple of tweaks suggested by the new version of Ruff",
+   "relevant": [
+    "7167c77"
+   ]
+  },
+  {
+   "id": "update_internal_type_annotations_and_upg",
+   "version": "0.97.0",
+   "query": "Update internal type annotations and upgrade mypy",
+   "relevant": [
+    "4ac55af"
+   ]
+  },
+  {
+   "id": "simplify_asyncexitstackmiddleware_as_wit",
+   "version": "0.97.0",
+   "query": "Simplify `AsyncExitStackMiddleware` as without Python 3.6 `AsyncExitStack` is always available",
+   "relevant": [
+    "17e49bc"
+   ]
+  },
+  {
+   "id": "fix_httpexception_header_type_annotation",
+   "version": "0.96.1",
+   "query": "Fix `HTTPException` header type annotations",
+   "relevant": [
+    "6dd8e56"
+   ]
+  },
+  {
+   "id": "fix_openapi_model_fields_int_validations",
+   "version": "0.96.1",
+   "query": "Fix OpenAPI model fields int validations, `gte` to `ge`",
+   "relevant": [
+    "2d35651"
+   ]
+  },
+  {
+   "id": "remove_media_type_from_orjsonresponse_as",
+   "version": "0.96.1",
+   "query": "Remove `media_type` from `ORJSONResponse` as it's inherited from the parent class",
+   "relevant": [
+    "52fd0af"
+   ]
+  },
+  {
+   "id": "instantiate_httpexception_only_when_need",
+   "version": "0.96.1",
+   "query": "Instantiate `HTTPException` only when needed, optimization refactor",
+   "relevant": [
+    "010d44e"
+   ]
+  },
+  {
+   "id": "update_create_cloned_field_to_use_a_glob",
+   "version": "0.96.0",
+   "query": "Update `create_cloned_field` to use a global cache and improve startup performance",
+   "relevant": [
+    "27618aa"
+   ]
+  },
+  {
+   "id": "fix_using_annotated_in_routers_or_path_o",
+   "version": "0.95.1",
+   "query": "Fix using `Annotated` in routers or path operations decorated multiple times",
+   "relevant": [
+    "fdf66c8"
+   ]
+  }
+ ]
+}

@@ -11,3 +11,9 @@ package-dir = {"" = "src"}
 
 [tool.setuptools.packages.find]
 where = ["src"]
+[tool.pytest.ini_options]
+# Only the offline unit tests (test_*.py). The older *_test.py files are scripts that call the
+# live GitHub/OpenAI APIs and are run by hand, so pytest must not collect them.
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-p no:cacheprovider"

@@ -68,20 +68,48 @@ def rule_trivial(raw: Dict) -> Optional[str]:
     return None
 
 
+# ---------- Checkpoint 6 rules (filter "v2", opt-in) ----------
+# The v1 rules were tuned on tqdm and kept 151 of 155 fastapi commits, because fastapi's history is
+# dominated by documentation, translation and dependency-bump commits that pass every v1 rule.
+# Both rules below were checked against every labelled milestone commit (flask, fastapi x2, tqdm,
+# requests) and drop none of them. A third candidate, "CI config only" (.github/...), was rejected:
+# it dropped requests' "support PyPy 3.9/3.10" milestone, which only edits the CI test matrix.
+DOCS_FILES = re.compile(r"(^|/)docs?/|\.(md|rst)$|(^|/)mkdocs[^/]*\.ya?ml$", re.IGNORECASE)
+DEPENDENCY_FILES = re.compile(r"(^|/)requirements[^/]*\.(txt|in)$")
+
+
+def rule_docs_only(raw: Dict) -> Optional[str]:
+    files = [f["filename"] for f in raw.get("files", [])]
+    if files and all(DOCS_FILES.search(fn) for fn in files):
+        return "docs/translation files only"
+    return None
+
+
+def rule_dependency_pins_only(raw: Dict) -> Optional[str]:
+    files = [f["filename"] for f in raw.get("files", [])]
+    if files and all(DEPENDENCY_FILES.search(fn) for fn in files):
+        return "dependency pin files only"
+    return None
+
+
 RULES = [rule_merge, rule_empty, rule_version_only, rule_assets_only, rule_trivial]
+RULES_V2 = RULES + [rule_docs_only, rule_dependency_pins_only]
+FILTER_RULES = {"v1": RULES, "v2": RULES_V2}
 
 
-def filter_commits(raw_commits: List[Dict], keep_shas: Tuple[str, ...] = ()) -> Tuple[List[Dict], List[Dict]]:
+def filter_commits(raw_commits: List[Dict], keep_shas: Tuple[str, ...] = (),
+                   rules: Optional[List] = None) -> Tuple[List[Dict], List[Dict]]:
     """Split raw GitHub commit JSON into (kept, dropped).
 
     keep_shas: commits that must never be dropped (e.g. first/last commit of the range).
+    rules: rule list to apply (default: the v1 RULES; pass RULES_V2 or FILTER_RULES["v2"] for v2).
     dropped entries are {"sha", "message", "reason"}.
     """
     kept, dropped = [], []
     for raw in raw_commits:
         reason = None
         if raw["sha"] not in keep_shas:
-            for rule in RULES:
+            for rule in (RULES if rules is None else rules):
                 reason = rule(raw)
                 if reason:
                     break

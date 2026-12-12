@@ -119,7 +119,8 @@ if config["run_all_btn"]:
                         prompt_file=prompt_path,
                         window_size=config.get("window_size", 100),
                     )
-                    rolling = RollingPipeline(api, embed_fn, newest_sha, oldest_sha, embedder_name="bge-m3")
+                    rolling = RollingPipeline(api, embed_fn, newest_sha, oldest_sha, embedder_name="bge-m3",
+                                              filter_version=config.get("filter_version", "v1"))
                     progress_bar = st.sidebar.progress(0.0, text="Running rolling windows...")
 
                     def _on_win(idx: int, total: int, _snap: dict) -> None:
@@ -138,7 +139,8 @@ if config["run_all_btn"]:
                     st.sidebar.success(f"✅ Rolling pipeline completed ({len(out['windows'])} windows)! See Tab 3.")
                 else:
                     st.session_state.pop("rolling_windows", None)
-                    pipe = CP4Pipeline(api, embed_fn, newest_sha, oldest_sha, embedder_name="bge-m3")
+                    pipe = CP4Pipeline(api, embed_fn, newest_sha, oldest_sha, embedder_name="bge-m3",
+                                       filter_version=config.get("filter_version", "v1"))
                     retrieval_cfg = RetrievalConfig(
                         name="end_to_end",
                         chunking=config["chunking"],

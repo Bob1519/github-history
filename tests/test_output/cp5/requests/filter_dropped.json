@@ -1,0 +1,242 @@
+[
+  {
+    "sha": "0c030f7",
+    "message": "Merge pull request #6702 from nateprewitt/no_char_detection",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "d6dded3",
+    "message": "Merge pull request #6700 from franekmagiera/update-redirect-to-invalid-uri-test",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "f1bb07d",
+    "message": "Merge pull request #6687 from psf/dependabot/github_actions/github/codeql-action-3.25.0",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "31ebb81",
+    "message": "Merge pull request #6682 from frenzymadness/pytest8",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "0790ea4",
+    "message": "Merge pull request #6680 from mbeijen/rfc9110",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "2a438c2",
+    "message": "Merge pull request #6677 from psf/dependabot/github_actions/actions/setup-python-5.1.0",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "8dd3b26",
+    "message": "Merge pull request #6302 from flysee/main",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "eeafb6a",
+    "message": "Merge pull request #6662 from sigmavirus24/fix-tls-floppy",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "a58d7f2",
+    "message": "Merge pull request #6655 from sigmavirus24/fix-tls-floppy",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "eea3bbf",
+    "message": "Merge pull request #6562 from amkarn258/issue-6223",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "f3f2611",
+    "message": "Merge pull request #6583 from EFord36/fix-broken-links",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "b8be93a",
+    "message": "Merge pull request #6589 from bruceadams/super_len_str_utf-8",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "3587a5f",
+    "message": "Merge pull request #6644 from sigmavirus24/bug/6643",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "382fc2c",
+    "message": "Merge pull request #6629 from Tarty/fix-6628-jsondecode-error-not-deserializable",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "7a13c04",
+    "message": "Merge pull request #6642 from nateprewitt/drop_python_37",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "9439fad",
+    "message": "Merge pull request #6641 from nateprewitt/fix_ci",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "46c1a3d",
+    "message": "Merge pull request #6640 from nateprewitt/community_docs_cleanup",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "4f3f189",
+    "message": "Merge pull request #6632 from psf/dependabot/github_actions/github/codeql-action-3.24.0",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "96b22fa",
+    "message": "Merge pull request #6619 from psf/dependabot/github_actions/github/codeql-action-3.23.0",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "72eccc8",
+    "message": "Merge pull request #6612 from miketheman/fix-docs-urls",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "f3f9784",
+    "message": "Merge pull request #6613 from miketheman/add-socks-label",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "1396eb6",
+    "message": "Merge pull request #6605 from jaikishpai/fix-#6604",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "e4c821a",
+    "message": "Merge pull request #6607 from psf/dependabot/github_actions/github/codeql-action-3.22.11",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "3b5978f",
+    "message": "Merge pull request #6592 from atatuzuner61/bug/6584",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "1ddf014",
+    "message": "Merge pull request #6600 from MestreLion/MestreLion-connection-timeout-note",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "51d0d83",
+    "message": "Merge pull request #6603 from nsoranzo/rtd_config",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "a25fde6",
+    "message": "Merge pull request #6599 from psf/dependabot/github_actions/actions/setup-python-5.0.0",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "769bc3a",
+    "message": "Merge pull request #6596 from psf/fix-autoclose-automtaion",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "0b4d494",
+    "message": "Merge pull request #6581 from EFord36/typo-fix",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "1584994",
+    "message": "fix docstring typo: a -> as",
+    "reason": "trivial change ('fix docstring typo: a -> as', <= 10 lines)"
+  },
+  {
+    "sha": "c6de5a1",
+    "message": "Merge pull request #6580 from psf/dependabot/github_actions/dessant/lock-threads-5.0.0",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "9e98a87",
+    "message": "Merge pull request #6574 from msea1/matthew/fix_space",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "839a8ed",
+    "message": "Merge pull request #6552 from swims-hjkl/issue/test_header_validation",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "b55bb15",
+    "message": "Merge pull request #6527 from sigmavirus24/update-templates",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "8199a2b",
+    "message": "Merge pull request #6548 from psf/dependabot/github_actions/github/codeql-action-2.22.1",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "ee93fac",
+    "message": "Merge pull request #6538 from psf/dependabot/github_actions/actions/checkout-4.1.0",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "8812812",
+    "message": "Merge pull request #6519 from psf/dependabot/github_actions/actions/checkout-4.0.0",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "8b560ec",
+    "message": "Merge pull request #6517 from jnhyperion/remove-pytest-ini",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "16dc70d",
+    "message": "Merge pull request #6516 from psf/dependabot/github_actions/actions/checkout-3.6.0",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "2ee5b0b",
+    "message": "Fix documentation monthly download badge (#6508)",
+    "reason": "trivial change ('Fix documentation monthly download badge (#6508)', <= 10 lines)"
+  },
+  {
+    "sha": "89f0eb9",
+    "message": "fix monthly download badge (#6507)",
+    "reason": "trivial change ('fix monthly download badge (#6507)', <= 10 lines)"
+  },
+  {
+    "sha": "d815276",
+    "message": "Merge pull request #6501 from psf/dependabot/github_actions/actions/checkout-3.5.3",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "9ff1a25",
+    "message": "Merge pull request #6502 from psf/dependabot/github_actions/github/codeql-action-2.21.3",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "09a241f",
+    "message": "Merge pull request #6500 from psf/dependabot/github_actions/actions/setup-python-4.7.0",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "6ad4936",
+    "message": "Merge pull request #6499 from psf/dependabot/github_actions/dessant/lock-threads-4.0.1",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "34a64bc",
+    "message": "Merge pull request #6266 from elprimato/spdx-conform-license",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "9b6c62e",
+    "message": "Merge branch 'main' into spdx-conform-license",
+    "reason": "merge commit (content already in branch commits)"
+  },
+  {
+    "sha": "22db55a",
+    "message": "Fix doc typo (#6467)",
+    "reason": "trivial change ('Fix doc typo (#6467)', <= 10 lines)"
+  }
+]

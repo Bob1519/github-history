@@ -121,6 +121,13 @@ def render_sidebar() -> Dict[str, Any]:
         value=True,
         help="Exclude merge commits, version bumps, assets, and trivial changes before embedding.",
     )
+    filter_v2 = st.sidebar.checkbox(
+        "Also drop docs/dependency-only commits (filter v2)",
+        value=False,
+        disabled=not use_filter,
+        help="Checkpoint 6 rules: drop commits that only touch documentation/translations or "
+             "requirements*.txt pins. Recommended for doc-heavy repos such as fastapi.",
+    )
     force_include = st.sidebar.checkbox(
         "Forced Inclusion",
         value=True,
@@ -180,6 +187,7 @@ def render_sidebar() -> Dict[str, Any]:
         "run_all_btn": run_all_btn,
         "chunking": chunking,
         "use_filter": use_filter,
+        "filter_version": "v2" if (use_filter and filter_v2) else "v1",
         "force_include": force_include,
         "query_mode": query_mode,
         "custom_query": custom_query,

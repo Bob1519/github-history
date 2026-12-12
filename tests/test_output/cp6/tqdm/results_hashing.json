@@ -1,0 +1,243 @@
+{
+  "repo": "tqdm/tqdm",
+  "range": "v2.0.0 -> v3.1.4",
+  "range_commits": 96,
+  "history_commits": 2132,
+  "num_milestones": 6,
+  "embedder": "hashing",
+  "window_size": 100,
+  "configs": {
+    "single_v1": {
+      "rolling": false,
+      "filter_version": "v1",
+      "kept_commits": 70,
+      "commits_in_context": 21,
+      "llm_calls": 1,
+      "max_window_context_chars": 41286,
+      "total_window_context_chars": 41286,
+      "milestones_covered": 6,
+      "milestones_total": 6,
+      "missed_ids": [],
+      "relevant_commits_in_context": 8,
+      "context_precision": 0.381,
+      "by_milestone": [
+        {
+          "id": "dynamic_resize",
+          "version": null,
+          "covered": true,
+          "position": 0.232
+        },
+        {
+          "id": "setup_make",
+          "version": null,
+          "covered": true,
+          "position": 0.053
+        },
+        {
+          "id": "smoothing",
+          "version": null,
+          "covered": true,
+          "position": 0.558
+        },
+        {
+          "id": "maxinterval",
+          "version": null,
+          "covered": true,
+          "position": 0.895
+        },
+        {
+          "id": "gui_abstraction",
+          "version": null,
+          "covered": true,
+          "position": 0.684
+        },
+        {
+          "id": "perf_test",
+          "version": null,
+          "covered": true,
+          "position": 0.758
+        }
+      ],
+      "per_window": null,
+      "seconds": 0.0
+    },
+    "single_v2": {
+      "rolling": false,
+      "filter_version": "v2",
+      "kept_commits": 65,
+      "commits_in_context": 21,
+      "llm_calls": 1,
+      "max_window_context_chars": 38277,
+      "total_window_context_chars": 38277,
+      "milestones_covered": 6,
+      "milestones_total": 6,
+      "missed_ids": [],
+      "relevant_commits_in_context": 10,
+      "context_precision": 0.476,
+      "by_milestone": [
+        {
+          "id": "dynamic_resize",
+          "version": null,
+          "covered": true,
+          "position": 0.232
+        },
+        {
+          "id": "setup_make",
+          "version": null,
+          "covered": true,
+          "position": 0.053
+        },
+        {
+          "id": "smoothing",
+          "version": null,
+          "covered": true,
+          "position": 0.558
+        },
+        {
+          "id": "maxinterval",
+          "version": null,
+          "covered": true,
+          "position": 0.895
+        },
+        {
+          "id": "gui_abstraction",
+          "version": null,
+          "covered": true,
+          "position": 0.684
+        },
+        {
+          "id": "perf_test",
+          "version": null,
+          "covered": true,
+          "position": 0.758
+        }
+      ],
+      "per_window": null,
+      "seconds": 0.0
+    },
+    "rolling_v1": {
+      "rolling": true,
+      "filter_version": "v1",
+      "kept_commits": 70,
+      "commits_in_context": 21,
+      "llm_calls": 1,
+      "max_window_context_chars": 41286,
+      "total_window_context_chars": 41286,
+      "milestones_covered": 6,
+      "milestones_total": 6,
+      "missed_ids": [],
+      "relevant_commits_in_context": 8,
+      "context_precision": 0.381,
+      "by_milestone": [
+        {
+          "id": "dynamic_resize",
+          "version": null,
+          "covered": true,
+          "position": 0.232
+        },
+        {
+          "id": "setup_make",
+          "version": null,
+          "covered": true,
+          "position": 0.053
+        },
+        {
+          "id": "smoothing",
+          "version": null,
+          "covered": true,
+          "position": 0.558
+        },
+        {
+          "id": "maxinterval",
+          "version": null,
+          "covered": true,
+          "position": 0.895
+        },
+        {
+          "id": "gui_abstraction",
+          "version": null,
+          "covered": true,
+          "position": 0.684
+        },
+        {
+          "id": "perf_test",
+          "version": null,
+          "covered": true,
+          "position": 0.758
+        }
+      ],
+      "per_window": [
+        {
+          "commits": 96,
+          "kept": 70,
+          "retrieved": 21,
+          "context_chars": 41286,
+          "covered": 6
+        }
+      ],
+      "seconds": 0.0
+    },
+    "rolling_v2": {
+      "rolling": true,
+      "filter_version": "v2",
+      "kept_commits": 65,
+      "commits_in_context": 21,
+      "llm_calls": 1,
+      "max_window_context_chars": 38277,
+      "total_window_context_chars": 38277,
+      "milestones_covered": 6,
+      "milestones_total": 6,
+      "missed_ids": [],
+      "relevant_commits_in_context": 10,
+      "context_precision": 0.476,
+      "by_milestone": [
+        {
+          "id": "dynamic_resize",
+          "version": null,
+          "covered": true,
+          "position": 0.232
+        },
+        {
+          "id": "setup_make",
+          "version": null,
+          "covered": true,
+          "position": 0.053
+        },
+        {
+          "id": "smoothing",
+          "version": null,
+          "covered": true,
+          "position": 0.558
+        },
+        {
+          "id": "maxinterval",
+          "version": null,
+          "covered": true,
+          "position": 0.895
+        },
+        {
+          "id": "gui_abstraction",
+          "version": null,
+          "covered": true,
+          "position": 0.684
+        },
+        {
+          "id": "perf_test",
+          "version": null,
+          "covered": true,
+          "position": 0.758
+        }
+      ],
+      "per_window": [
+        {
+          "commits": 96,
+          "kept": 65,
+          "retrieved": 21,
+          "context_chars": 38277,
+          "covered": 6
+        }
+      ],
+      "seconds": 0.0
+    }
+  }
+}

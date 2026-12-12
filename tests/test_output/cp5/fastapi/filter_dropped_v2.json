@@ -1,0 +1,597 @@
+[
+  {
+    "sha": "bd32bca",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "df16699",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "5f855b1",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "594b1ae",
+    "message": "\ud83d\udcdd Add note to docs about Separate Input and Output Schemas with FastAPI version (#10150)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "f3ab547",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "859d404",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "098778e",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "10a127e",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "3971c44",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "b406dd9",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "8e38261",
+    "message": "\ud83d\udcdd Update Advanced docs, add links to sponsor courses (#10113)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "486cd13",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "08feaf0",
+    "message": "\ud83d\udcdd Update docs for generating clients (#10112)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "0fe434c",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "e04953a",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "a6ae5af",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "e93d15c",
+    "message": "\ud83d\udd27 Update sponsors, add Speakeasy (#10098)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "50b6ff7",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "d46cd0b",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "dafaf6a",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "87cc40e",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "25059a7",
+    "message": "\ud83c\udf10 Add Japanese translation for `docs/ja/docs/deployment/concepts.md` (#10062)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "2a5cc5f",
+    "message": "\ud83c\udf10 Add Japanese translation for `docs/ja/docs/deployment/server-workers.md` (#10064)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "014262c",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "9d6ce82",
+    "message": "\ud83c\udf10 Update Japanese translation for `docs/ja/docs/deployment/docker.md` (#10073)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "48d203a",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "47166ed",
+    "message": "\ud83c\udf10 Add Ukrainian translation for `docs/uk/docs/fastapi-people.md` (#10059)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "78f38c6",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "e6afc59",
+    "message": "\ud83c\udf10 Add Ukrainian translation for `docs/uk/docs/tutorial/cookie-params.md` (#10032)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "5c2a155",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "fe3eaf6",
+    "message": "\ud83c\udf10 Add Russian translation for `docs/ru/docs/deployment/docker.md` (#9971)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "1f0d908",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "f0ab797",
+    "message": "\ud83c\udf10 Add Vietnamese translation for `docs/vi/docs/python-types.md` (#10047)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "82fafcc",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "8739872",
+    "message": "\ud83d\udd27 Add sponsor Porter (#10051)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "01383a5",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "14c96ef",
+    "message": "\ud83d\udd27 Update sponsors, add Jina back as bronze sponsor (#10050)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "942ee69",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "6df10c9",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "0f4a962",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "bdd9912",
+    "message": "\u270f\ufe0f Fix typo in deprecation warnings in `fastapi/params.py` (#9854)",
+    "reason": "trivial change ('\u270f\ufe0f Fix typo in deprecation warnings in `fastapi/pa', <= 10 lines)"
+  },
+  {
+    "sha": "69d5ebf",
+    "message": "\u270f\ufe0f Fix typo in release notes (#9835)",
+    "reason": "trivial change ('\u270f\ufe0f Fix typo in release notes (#9835)', <= 10 lines)"
+  },
+  {
+    "sha": "bb7bbaf",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "87e126b",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "33e77b6",
+    "message": "\ud83d\udcdd Add external article: Build an SMS Spam Classifier Serverless Database with FaunaDB and FastAPI (#9847)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "51f5497",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "0b496ea",
+    "message": "\ud83d\udcdd Fix typo in `docs/en/docs/contributing.md` (#9878)",
+    "reason": "trivial change ('\ud83d\udcdd Fix typo in `docs/en/docs/contributing.md` (#987', <= 10 lines)"
+  },
+  {
+    "sha": "b76112f",
+    "message": "\ud83d\udcdd Fix code highlighting in `docs/en/docs/tutorial/bigger-applications.md` (#9806)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "f2e80fa",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "d86a695",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "1c919de",
+    "message": "\ud83c\udf10 Add Russian translation for `docs/ru/docs/tutorial/dependencies/global-dependencies.md` (#9970)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "5891be5",
+    "message": "\ud83c\udf10 Add Urdu translation for `docs/ur/docs/benchmarks.md` (#9974)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "abfcb59",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "0148c95",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "8f316be",
+    "message": "\u2b06 Bump mypy from 1.4.0 to 1.4.1 (#9756)",
+    "reason": "dependency pin files only"
+  },
+  {
+    "sha": "d48a184",
+    "message": "\u2b06 Bump mkdocs-material from 9.1.17 to 9.1.21 (#9960)",
+    "reason": "dependency pin files only"
+  },
+  {
+    "sha": "4b52777",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "89a7cea",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "944c591",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "1c20514",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "d943e02",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "b3a1f91",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "3af7265",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "10b4c31",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "94c48cf",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "a73cdae",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "3fa6cfb",
+    "message": "\ud83d\udc65 Update FastAPI People (#9999)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "ad1d7f5",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "3829129",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "165f29f",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "b473cdd",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "2d8a776",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "88d9679",
+    "message": "\ud83c\udf10 Add Russian translation for `docs/ru/docs/tutorial/security/index.md` (#9963)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "01f91fd",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "c2a33f1",
+    "message": "\ud83c\udf71 Update sponsors, Fern badge (#9982)",
+    "reason": "binary/asset files only"
+  },
+  {
+    "sha": "6c8c3b7",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "74de15d",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "1da0a7a",
+    "message": "\ud83d\udd27 Update sponsor Fern (#9979)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "d38e86e",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "cd6d75e",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "076bdea",
+    "message": "\ud83c\udf10 Remove Vietnamese note about missing translation (#9957)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "effa578",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "bec5530",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "7b3d770",
+    "message": "\ud83c\udf10 Add Ukrainian translation for `docs/uk/docs/tutorial/body.md` (#4574)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "643d8e4",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "c52c940",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "1d088ea",
+    "message": "\ud83c\udf10 Add Vietnamese translation for `docs/vi/docs/features.md` and `docs/vi/docs/index.md` (#3006)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "77cfb3c",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "5587103",
+    "message": "\ud83c\udf10 Add Korean translation for `docs/ko/docs/async.md` (#4179)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "e334065",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "5d3f51c",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "e081145",
+    "message": "\ud83c\udf10 Add Chinese translation for `docs/zh/docs/tutorial/background-tasks.md` (#9812)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "a52875c",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "570ca01",
+    "message": "\ud83d\udd27 Update sponsors, add Fern (#9956)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "04b9a67",
+    "message": "\ud83c\udf10 Add French translation for `docs/fr/docs/tutorial/query-params-str-validations.md` (#4075)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "02ed00c",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "35707a1",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "e79dc96",
+    "message": "\ud83c\udf10 Add French translation for `docs/fr/docs/tutorial/index.md` (#2234)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "2dcf78f",
+    "message": "\ud83c\udf10 Add French translation for `docs/fr/docs/contributing.md` (#2132)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "d7c6894",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "3ffebbc",
+    "message": "\ud83c\udf10 Add French translation for `docs/fr/docs/benchmarks.md` (#2155)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "943baa3",
+    "message": "\ud83c\udf10 Update Chinese translations with new source files (#9738)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "6a95a3a",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "608cc4f",
+    "message": "\ud83c\udf10 Add Russian translation for `docs/tutorial/request-forms.md` (#9841)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "39318a3",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "703a1f2",
+    "message": "\ud83c\udf10 Update Chinese translation for `docs/zh/docs/tutorial/handling-errors.md` (#9485)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "7cdea41",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "f7e3559",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "2d69531",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "73c3974",
+    "message": "\ud83d\udc65 Update FastAPI People (#9775)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "ea92dca",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "eaa14e1",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "c165be3",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "5f85e2c",
+    "message": "\ud83d\udcdd Update links for self-hosted Swagger UI, point to v5, for OpenAPI 31.0 (#9834)",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "179e409",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "bb7e5b7",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "8a198fc",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "6bd4f53",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  },
+  {
+    "sha": "0f105d9",
+    "message": "\ud83d\udcdd Update release notes",
+    "reason": "docs/translation files only"
+  }
+]

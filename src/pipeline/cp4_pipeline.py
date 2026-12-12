@@ -14,7 +14,7 @@ from pathlib import Path
 from typing import Callable, Dict, List
 
 from chunking.chunkers import per_commit_chunks, per_file_chunks
-from filtering.noise_filter import filter_commits
+from filtering.noise_filter import FILTER_RULES, filter_commits
 from github_api.github_api import GitHubAPI
 from vector_store.faiss_index import CommitVectorStore
 
@@ -47,10 +47,16 @@ class RetrievalConfig:
 
 class CP4Pipeline:
     def __init__(self, github: GitHubAPI, embed_fn: Callable, newest_sha: str, oldest_sha: str,
-                 embedder_name: str = "bge-m3"):
+                 embedder_name: str = "bge-m3", filter_version: str = "v1",
+                 embedding_cache_tag: str = None):
+        """filter_version: "v1" (CP4 rules) or "v2" (adds docs-only and dependency-pin-only rules).
+        embedding_cache_tag: name of the embedding cache; defaults to embedder_name. The rolling
+        pipeline gives each window its own embedder_name but one shared cache tag."""
         self.github = github
         self.embed_fn = embed_fn
         self.embedder_name = embedder_name
+        self.filter_version = filter_version
+        self.embedding_cache_tag = embedding_cache_tag or embedder_name
         self._stores: Dict[tuple, CommitVectorStore] = {}
 
         all_shas = github.fetch_all_commit_shas()
@@ -62,7 +68,8 @@ class CP4Pipeline:
         self.first_sha, self.last_sha = self.range_shas[-1], self.range_shas[0]
 
         kept, self.dropped = filter_commits([self.raw[s] for s in self.range_shas],
-                                            keep_shas=(self.first_sha, self.last_sha))
+                                            keep_shas=(self.first_sha, self.last_sha),
+                                            rules=FILTER_RULES[filter_version])
         self.kept_shas = [c["sha"] for c in kept]
 
     # ---------- indexing ----------
@@ -79,8 +86,12 @@ class CP4Pipeline:
                 chunks = per_file_chunks([self.raw[s] for s in shas])
             else:
                 raise ValueError(f"unknown chunking {config.chunking}")
-            name = f"{self.github.repo}_cp4_{self.embedder_name}_{config.chunking}_{'filtered' if config.use_filter else 'all'}"
-            store = CommitVectorStore(self.embed_fn, name=name, index_type="flat")
+            filt = f"filtered{'' if self.filter_version == 'v1' else '_' + self.filter_version}" if config.use_filter else "all"
+            name = f"{self.github.repo}_cp4_{self.embedder_name}_{config.chunking}_{filt}"
+            # The embedding text of a commit/file does not depend on filtering or windowing, so all
+            # stores with the same embedder and chunking share one embedding cache.
+            cache = f"{self.github.repo}_emb_{self.embedding_cache_tag}_{config.chunking}"
+            store = CommitVectorStore(self.embed_fn, name=name, index_type="flat", embedding_cache_name=cache)
             store.build(chunks, use_cache=True, save=True)
             self._stores[key] = store
         return self._stores[key]

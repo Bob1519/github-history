@@ -1,0 +1,343 @@
+{
+  "repo": "tqdm/tqdm",
+  "range": "v2.0.0 -> v3.1.4",
+  "newest_sha": "d6ad58fe5ef7b1e838d8078963d9e890e32f3985",
+  "oldest_sha": "4d7aac956b414dd396ac807a8b19f30be15711ee",
+  "num_milestones": 6,
+  "embedder": "hashing",
+  "max_seq_length": null,
+  "filter_version": "v1",
+  "fetch_and_parse_s": 0.0,
+  "filter": {
+    "total_commits": 96,
+    "kept": 70,
+    "dropped": 26,
+    "drop_reasons": {
+      "merge commit": 12,
+      "version bump only": 5,
+      "trivial change": 5,
+      "binary/asset files only": 4
+    },
+    "labelled_commits_missing_from_range": [],
+    "labelled_commits_dropped": []
+  },
+  "part_a_milestone_retrieval": {
+    "per_commit": {
+      "summary": {
+        "hit@1": 0.5,
+        "hit@3": 0.667,
+        "hit@5": 0.667,
+        "hit@10": 0.667,
+        "recall@1": 0.242,
+        "recall@3": 0.342,
+        "recall@5": 0.417,
+        "recall@10": 0.525,
+        "mrr": 0.583,
+        "num_chunks": 96
+      },
+      "per_milestone": {
+        "dynamic_resize": {
+          "hit@1": 0,
+          "hit@3": 0,
+          "hit@5": 0,
+          "hit@10": 0,
+          "recall@1": 0.0,
+          "recall@3": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "rr": 0.0,
+          "top5": [
+            "0de9848",
+            "7bf9914",
+            "4d7aac9",
+            "e3ae449",
+            "bcaad33"
+          ]
+        },
+        "setup_make": {
+          "hit@1": 1,
+          "hit@3": 1,
+          "hit@5": 1,
+          "hit@10": 1,
+          "recall@1": 0.2,
+          "recall@3": 0.4,
+          "recall@5": 0.4,
+          "recall@10": 0.8,
+          "rr": 1.0,
+          "top5": [
+            "7405a59",
+            "bee450d",
+            "7decf04",
+            "45e82ef",
+            "8a11ecf"
+          ]
+        },
+        "smoothing": {
+          "hit@1": 0,
+          "hit@3": 1,
+          "hit@5": 1,
+          "hit@10": 1,
+          "recall@1": 0.0,
+          "recall@3": 0.4,
+          "recall@5": 0.6,
+          "recall@10": 0.6,
+          "rr": 0.5,
+          "top5": [
+            "0de9848",
+            "ac8c512",
+            "370780a",
+            "7946b6f",
+            "f792424"
+          ]
+        },
+        "maxinterval": {
+          "hit@1": 1,
+          "hit@3": 1,
+          "hit@5": 1,
+          "hit@10": 1,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "rr": 1.0,
+          "top5": [
+            "613b5e1",
+            "4320ffb",
+            "a925102",
+            "6313cc9",
+            "bcaad33"
+          ]
+        },
+        "gui_abstraction": {
+          "hit@1": 1,
+          "hit@3": 1,
+          "hit@5": 1,
+          "hit@10": 1,
+          "recall@1": 0.25,
+          "recall@3": 0.25,
+          "recall@5": 0.5,
+          "recall@10": 0.75,
+          "rr": 1.0,
+          "top5": [
+            "1f4c1b6",
+            "8a11ecf",
+            "9153376",
+            "b1a780d",
+            "df0e647"
+          ]
+        },
+        "perf_test": {
+          "hit@1": 0,
+          "hit@3": 0,
+          "hit@5": 0,
+          "hit@10": 0,
+          "recall@1": 0.0,
+          "recall@3": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "rr": 0.0,
+          "top5": [
+            "370780a",
+            "088d4be",
+            "f792424",
+            "e5da04e",
+            "6fd1182"
+          ]
+        }
+      }
+    },
+    "per_commit+filter": {
+      "summary": {
+        "hit@1": 0.5,
+        "hit@3": 0.667,
+        "hit@5": 0.667,
+        "hit@10": 0.833,
+        "recall@1": 0.242,
+        "recall@3": 0.383,
+        "recall@5": 0.45,
+        "recall@10": 0.633,
+        "mrr": 0.602,
+        "num_chunks": 70
+      },
+      "per_milestone": {
+        "dynamic_resize": {
+          "hit@1": 0,
+          "hit@3": 0,
+          "hit@5": 0,
+          "hit@10": 0,
+          "recall@1": 0.0,
+          "recall@3": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "rr": 0.0,
+          "top5": [
+            "0de9848",
+            "7bf9914",
+            "4d7aac9",
+            "e3ae449",
+            "a5130ec"
+          ]
+        },
+        "setup_make": {
+          "hit@1": 1,
+          "hit@3": 1,
+          "hit@5": 1,
+          "hit@10": 1,
+          "recall@1": 0.2,
+          "recall@3": 0.4,
+          "recall@5": 0.6,
+          "recall@10": 0.8,
+          "rr": 1.0,
+          "top5": [
+            "7405a59",
+            "bee450d",
+            "7decf04",
+            "45e82ef",
+            "11ecc25"
+          ]
+        },
+        "smoothing": {
+          "hit@1": 0,
+          "hit@3": 1,
+          "hit@5": 1,
+          "hit@10": 1,
+          "recall@1": 0.0,
+          "recall@3": 0.4,
+          "recall@5": 0.6,
+          "recall@10": 1.0,
+          "rr": 0.5,
+          "top5": [
+            "0de9848",
+            "ac8c512",
+            "370780a",
+            "7946b6f",
+            "6c1932a"
+          ]
+        },
+        "maxinterval": {
+          "hit@1": 1,
+          "hit@3": 1,
+          "hit@5": 1,
+          "hit@10": 1,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "rr": 1.0,
+          "top5": [
+            "613b5e1",
+            "4320ffb",
+            "f4c3b2b",
+            "ec3d315",
+            "04483f6"
+          ]
+        },
+        "gui_abstraction": {
+          "hit@1": 1,
+          "hit@3": 1,
+          "hit@5": 1,
+          "hit@10": 1,
+          "recall@1": 0.25,
+          "recall@3": 0.5,
+          "recall@5": 0.5,
+          "recall@10": 0.75,
+          "rr": 1.0,
+          "top5": [
+            "1f4c1b6",
+            "b1a780d",
+            "df0e647",
+            "7decf04",
+            "7be2fdc"
+          ]
+        },
+        "perf_test": {
+          "hit@1": 0,
+          "hit@3": 0,
+          "hit@5": 0,
+          "hit@10": 1,
+          "recall@1": 0.0,
+          "recall@3": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.25,
+          "rr": 0.111,
+          "top5": [
+            "370780a",
+            "088d4be",
+            "e5da04e",
+            "2b39c90",
+            "43f3c12"
+          ]
+        }
+      }
+    }
+  },
+  "part_b_pipeline_coverage": {
+    "per_commit | cp3_single_query": {
+      "commits_in_context": 5,
+      "milestones_covered": 1,
+      "milestones_total": 6,
+      "covered_ids": [
+        "gui_abstraction"
+      ],
+      "missed_ids": [
+        "dynamic_resize",
+        "setup_make",
+        "smoothing",
+        "maxinterval",
+        "perf_test"
+      ],
+      "relevant_commits_in_context": 1,
+      "context_precision": 0.2
+    },
+    "per_commit | cp4_multi_query": {
+      "commits_in_context": 21,
+      "milestones_covered": 5,
+      "milestones_total": 6,
+      "covered_ids": [
+        "dynamic_resize",
+        "smoothing",
+        "maxinterval",
+        "gui_abstraction",
+        "perf_test"
+      ],
+      "missed_ids": [
+        "setup_make"
+      ],
+      "relevant_commits_in_context": 5,
+      "context_precision": 0.238
+    },
+    "per_commit+filter | cp3_single_query": {
+      "commits_in_context": 5,
+      "milestones_covered": 1,
+      "milestones_total": 6,
+      "covered_ids": [
+        "gui_abstraction"
+      ],
+      "missed_ids": [
+        "dynamic_resize",
+        "setup_make",
+        "smoothing",
+        "maxinterval",
+        "perf_test"
+      ],
+      "relevant_commits_in_context": 1,
+      "context_precision": 0.2
+    },
+    "per_commit+filter | cp4_multi_query": {
+      "commits_in_context": 21,
+      "milestones_covered": 6,
+      "milestones_total": 6,
+      "covered_ids": [
+        "dynamic_resize",
+        "setup_make",
+        "smoothing",
+        "maxinterval",
+        "gui_abstraction",
+        "perf_test"
+      ],
+      "missed_ids": [],
+      "relevant_commits_in_context": 8,
+      "context_precision": 0.381
+    }
+  }
+}

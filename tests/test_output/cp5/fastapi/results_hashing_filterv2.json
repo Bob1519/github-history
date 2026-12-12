@@ -1,0 +1,464 @@
+{
+  "repo": "fastapi/fastapi",
+  "range": "0.99.0 -> 0.103.0",
+  "newest_sha": "415eb1405a5bc93a32e14c15d690517c95d26743",
+  "oldest_sha": "983f1d34dbc9443fcd12159647aabdeabc5032a7",
+  "num_milestones": 9,
+  "embedder": "hashing",
+  "max_seq_length": null,
+  "filter_version": "v2",
+  "fetch_and_parse_s": 0.0,
+  "filter": {
+    "total_commits": 155,
+    "kept": 36,
+    "dropped": 119,
+    "drop_reasons": {
+      "docs/translation files only": 113,
+      "trivial change": 3,
+      "dependency pin files only": 2,
+      "binary/asset files only": 1
+    },
+    "labelled_commits_missing_from_range": [],
+    "labelled_commits_dropped": []
+  },
+  "part_a_milestone_retrieval": {
+    "per_commit": {
+      "summary": {
+        "hit@1": 0.556,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@1": 0.556,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.759,
+        "num_chunks": 155
+      },
+      "per_milestone": {
+        "openapi_examples": {
+          "hit@1": 0,
+          "hit@3": 1,
+          "hit@5": 1,
+          "hit@10": 1,
+          "recall@1": 0.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "rr": 0.5,
+          "top5": [
+            "df16699",
+            "1b714b3",
+            "d4201a4",
+            "8e38261",
+            "098778e"
+          ]
+        },
+        "separate_io_schemas": {
+          "hit@1": 0,
+          "hit@3": 1,
+          "hit@5": 1,
+          "hit@10": 1,
+          "recall@1": 0.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "rr": 0.333,
+          "top5": [
+            "859d404",
+            "098778e",
+            "ea43f22",
+            "594b1ae",
+            "7a06de2"
+          ]
+        },
+        "response_validation_error_details": {
+          "hit@1": 0,
+          "hit@3": 1,
+          "hit@5": 1,
+          "hit@10": 1,
+          "recall@1": 0.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "rr": 0.5,
+          "top5": [
+            "d46cd0b",
+            "5e8f7f1",
+            "2a5cc5f",
+            "1e6bfa1",
+            "89537a0"
+          ]
+        },
+        "serialization_mode": {
+          "hit@1": 1,
+          "hit@3": 1,
+          "hit@5": 1,
+          "hit@10": 1,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "rr": 1.0,
+          "top5": [
+            "19a2c3b",
+            "1c20514",
+            "0976185",
+            "059fb12",
+            "77d1f69"
+          ]
+        },
+        "anyurl_compat": {
+          "hit@1": 0,
+          "hit@3": 1,
+          "hit@5": 1,
+          "hit@10": 1,
+          "recall@1": 0.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "rr": 0.5,
+          "top5": [
+            "0976185",
+            "6c99e90",
+            "69d5ebf",
+            "7cdea41",
+            "059fb12"
+          ]
+        },
+        "pydantic_v2": {
+          "hit@1": 1,
+          "hit@3": 1,
+          "hit@5": 1,
+          "hit@10": 1,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "rr": 1.0,
+          "top5": [
+            "0976185",
+            "69d5ebf",
+            "059fb12",
+            "77d1f69",
+            "bb7e5b7"
+          ]
+        },
+        "new_param_fields": {
+          "hit@1": 1,
+          "hit@3": 1,
+          "hit@5": 1,
+          "hit@10": 1,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "rr": 1.0,
+          "top5": [
+            "0976185",
+            "059fb12",
+            "77d1f69",
+            "bdd9912",
+            "1b714b3"
+          ]
+        },
+        "pydantic_settings": {
+          "hit@1": 1,
+          "hit@3": 1,
+          "hit@5": 1,
+          "hit@10": 1,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "rr": 1.0,
+          "top5": [
+            "0976185",
+            "53220b9",
+            "059fb12",
+            "77d1f69",
+            "69d5ebf"
+          ]
+        },
+        "json_schema_bools": {
+          "hit@1": 1,
+          "hit@3": 1,
+          "hit@5": 1,
+          "hit@10": 1,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "rr": 1.0,
+          "top5": [
+            "07e1dea",
+            "6bd4f53",
+            "1b714b3",
+            "19a2c3b",
+            "859d404"
+          ]
+        }
+      }
+    },
+    "per_commit+filter": {
+      "summary": {
+        "hit@1": 0.889,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "hit@10": 1.0,
+        "recall@1": 0.889,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.944,
+        "num_chunks": 36
+      },
+      "per_milestone": {
+        "openapi_examples": {
+          "hit@1": 1,
+          "hit@3": 1,
+          "hit@5": 1,
+          "hit@10": 1,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "rr": 1.0,
+          "top5": [
+            "1b714b3",
+            "d4201a4",
+            "ea43f22",
+            "5e59acd",
+            "dd4e78c"
+          ]
+        },
+        "separate_io_schemas": {
+          "hit@1": 1,
+          "hit@3": 1,
+          "hit@5": 1,
+          "hit@10": 1,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "rr": 1.0,
+          "top5": [
+            "ea43f22",
+            "7a06de2",
+            "07e1dea",
+            "8cd7cfc",
+            "19a2c3b"
+          ]
+        },
+        "response_validation_error_details": {
+          "hit@1": 1,
+          "hit@3": 1,
+          "hit@5": 1,
+          "hit@10": 1,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "rr": 1.0,
+          "top5": [
+            "5e8f7f1",
+            "1e6bfa1",
+            "89537a0",
+            "37818f5",
+            "25694f5"
+          ]
+        },
+        "serialization_mode": {
+          "hit@1": 1,
+          "hit@3": 1,
+          "hit@5": 1,
+          "hit@10": 1,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "rr": 1.0,
+          "top5": [
+            "19a2c3b",
+            "0976185",
+            "059fb12",
+            "77d1f69",
+            "53220b9"
+          ]
+        },
+        "anyurl_compat": {
+          "hit@1": 0,
+          "hit@3": 1,
+          "hit@5": 1,
+          "hit@10": 1,
+          "recall@1": 0.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "rr": 0.5,
+          "top5": [
+            "0976185",
+            "6c99e90",
+            "059fb12",
+            "77d1f69",
+            "53220b9"
+          ]
+        },
+        "pydantic_v2": {
+          "hit@1": 1,
+          "hit@3": 1,
+          "hit@5": 1,
+          "hit@10": 1,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "rr": 1.0,
+          "top5": [
+            "0976185",
+            "059fb12",
+            "77d1f69",
+            "53220b9",
+            "19a2c3b"
+          ]
+        },
+        "new_param_fields": {
+          "hit@1": 1,
+          "hit@3": 1,
+          "hit@5": 1,
+          "hit@10": 1,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "rr": 1.0,
+          "top5": [
+            "0976185",
+            "059fb12",
+            "77d1f69",
+            "1b714b3",
+            "53220b9"
+          ]
+        },
+        "pydantic_settings": {
+          "hit@1": 1,
+          "hit@3": 1,
+          "hit@5": 1,
+          "hit@10": 1,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "rr": 1.0,
+          "top5": [
+            "0976185",
+            "53220b9",
+            "059fb12",
+            "77d1f69",
+            "6c99e90"
+          ]
+        },
+        "json_schema_bools": {
+          "hit@1": 1,
+          "hit@3": 1,
+          "hit@5": 1,
+          "hit@10": 1,
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "rr": 1.0,
+          "top5": [
+            "07e1dea",
+            "1b714b3",
+            "19a2c3b",
+            "4d83f98",
+            "ea43f22"
+          ]
+        }
+      }
+    }
+  },
+  "part_b_pipeline_coverage": {
+    "per_commit | cp3_single_query": {
+      "commits_in_context": 5,
+      "milestones_covered": 1,
+      "milestones_total": 9,
+      "covered_ids": [
+        "separate_io_schemas"
+      ],
+      "missed_ids": [
+        "openapi_examples",
+        "response_validation_error_details",
+        "serialization_mode",
+        "anyurl_compat",
+        "pydantic_v2",
+        "new_param_fields",
+        "pydantic_settings",
+        "json_schema_bools"
+      ],
+      "relevant_commits_in_context": 1,
+      "context_precision": 0.2
+    },
+    "per_commit | cp4_multi_query": {
+      "commits_in_context": 22,
+      "milestones_covered": 4,
+      "milestones_total": 9,
+      "covered_ids": [
+        "openapi_examples",
+        "pydantic_v2",
+        "new_param_fields",
+        "pydantic_settings"
+      ],
+      "missed_ids": [
+        "separate_io_schemas",
+        "response_validation_error_details",
+        "serialization_mode",
+        "anyurl_compat",
+        "json_schema_bools"
+      ],
+      "relevant_commits_in_context": 2,
+      "context_precision": 0.091
+    },
+    "per_commit+filter | cp3_single_query": {
+      "commits_in_context": 5,
+      "milestones_covered": 2,
+      "milestones_total": 9,
+      "covered_ids": [
+        "openapi_examples",
+        "separate_io_schemas"
+      ],
+      "missed_ids": [
+        "response_validation_error_details",
+        "serialization_mode",
+        "anyurl_compat",
+        "pydantic_v2",
+        "new_param_fields",
+        "pydantic_settings",
+        "json_schema_bools"
+      ],
+      "relevant_commits_in_context": 2,
+      "context_precision": 0.4
+    },
+    "per_commit+filter | cp4_multi_query": {
+      "commits_in_context": 17,
+      "milestones_covered": 7,
+      "milestones_total": 9,
+      "covered_ids": [
+        "openapi_examples",
+        "separate_io_schemas",
+        "serialization_mode",
+        "pydantic_v2",
+        "new_param_fields",
+        "pydantic_settings",
+        "json_schema_bools"
+      ],
+      "missed_ids": [
+        "response_validation_error_details",
+        "anyurl_compat"
+      ],
+      "relevant_commits_in_context": 5,
+      "context_precision": 0.294
+    }
+  }
+}

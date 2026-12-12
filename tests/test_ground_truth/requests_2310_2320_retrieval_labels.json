@@ -1,0 +1,18 @@
+{
+  "_description": "Retrieval ground truth for psf/requests v2.31.0 (147c851) -> v2.32.0 (d6ebc4a), 129 commits. Each item in the official 2.32.0 changelog (HISTORY.md at tag v2.32.0) is mapped to the non-merge commit(s) that implement it, by matching the changelog's PR numbers to merged branch commits. The security fix (GHSA-9wx4-h78v-vm56) has no PR number; it is the commit that changes how the connection pool is selected from TLS settings. The 'Starting in 2.33.0 ... hatchling' note announces a future change and has no commit. #6641 also contains Sphinx and httpbin pin commits; only the PyPy commit is labelled.",
+  "repo": "psf/requests",
+  "newest_sha": "d6ebc4a2f1f68b7e355fb7e4dd5ffc0845547f9f",
+  "oldest_sha": "147c8511ddbfa5e8f71bbf5c18ede0c4ceb3bba4",
+  "milestones": [
+    {"id": "verify_false_pool", "query": "Fix verify=False on first Session request leaking to later requests to the same origin", "relevant": ["c0813a2"]},
+    {"id": "ssl_context_reuse", "query": "verify=True reuses a global SSLContext to reduce certificate load time", "relevant": ["9a40d12"]},
+    {"id": "optional_chardet", "query": "Optional character detection: chardet or charset_normalizer may be absent", "relevant": ["555b870"]},
+    {"id": "emoji_content_length", "query": "Fix content-length calculation for strings containing emoji / multi-byte characters", "relevant": ["3fd309a", "f670704"]},
+    {"id": "jsondecodeerror_pickle", "query": "Fix deserialization bug in JSONDecodeError", "relevant": ["3ff3ff2"]},
+    {"id": "leading_path_separator", "query": "Trim extra leading path separators so urllib3 does not reparse the URI", "relevant": ["60389df"]},
+    {"id": "python_312", "query": "Add support for CPython 3.12", "relevant": ["e9fa2e2"]},
+    {"id": "pypy_versions", "query": "Support PyPy 3.9 and 3.10, drop PyPy 3.7 and 3.8", "relevant": ["28855fd"]},
+    {"id": "drop_python_37", "query": "Drop support for CPython 3.7", "relevant": ["58cea7a"]},
+    {"id": "src_layout", "query": "Move package source into the src/requests directory", "relevant": ["d63e94f"]}
+  ]
+}

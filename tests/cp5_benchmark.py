@@ -1,4 +1,4 @@
-"""Checkpoint 5: multi-repository benchmark (tqdm, pallets/flask, fastapi/fastapi).
+"""Checkpoint 5/6: multi-repository benchmark (tqdm, pallets/flask, fastapi/fastapi, psf/requests).
 
 CP4 tuned the pipeline on a single tqdm range. This script checks whether the CP4 findings
 (noise filter, per-commit chunking, multi-query retrieval, forced first/last/README) carry over
@@ -6,6 +6,7 @@ to two larger, better-documented projects whose maintainers publish detailed cha
 
     flask    pallets/flask    3.0.3  -> 3.1.0    (118 commits, 47 merges, 10 changelog milestones)
     fastapi  fastapi/fastapi  0.99.0 -> 0.103.0  (155 commits, mostly docs/translations, 9 milestones)
+    requests psf/requests     v2.31.0 -> v2.32.0 (129 commits, 10 milestones; added in Checkpoint 6)
     tqdm     tqdm/tqdm        v2.0.0 -> v3.1.4   (CP4 range, kept as the reference point)
 
 Ground truth for each range is condensed from the maintainers' own release notes
@@ -16,6 +17,8 @@ Run from the repo root:
     python tests/cp5_benchmark.py --retrieval-only     # no OpenAI cost: filter + retrieval metrics
     python tests/cp5_benchmark.py                      # + end-to-end summaries, judged (gpt-4o-mini)
     python tests/cp5_benchmark.py --repos flask --repeats 1
+    python tests/cp5_benchmark.py --retrieval-only --filter-version v2     # CP6 noise filter
+    python tests/cp5_benchmark.py --retrieval-only --embedder minilm       # CP6 embedder comparison
 
 Per repo it reports:
   * filter: commits kept/dropped, drop reasons, and whether any labelled commit was dropped
@@ -35,7 +38,7 @@ import statistics
 import time
 from pathlib import Path
 
-from cp4_common import ROOT, make_embedder
+from cp4_common import EMBEDDERS, ROOT, embedder_tag, make_embedder
 from dotenv import load_dotenv
 from github_api.github_api import GitHubAPI
 from pipeline.cp4_pipeline import CP3_QUERY, MULTI_QUERIES, CP4Pipeline, RetrievalConfig
@@ -60,6 +63,14 @@ REPOS = {
         "range": "0.99.0 -> 0.103.0",
         "ground_truth": GT_DIR / "fastapi_099_103_ground_truth.md",
         "labels": GT_DIR / "fastapi_099_103_retrieval_labels.json",
+    },
+    "requests": {  # added in Checkpoint 6
+        "owner": "psf", "repo": "requests",
+        "newest": "d6ebc4a2f1f68b7e355fb7e4dd5ffc0845547f9f",  # v2.32.0
+        "oldest": "147c8511ddbfa5e8f71bbf5c18ede0c4ceb3bba4",  # v2.31.0
+        "range": "v2.31.0 -> v2.32.0",
+        "ground_truth": GT_DIR / "requests_2310_2320_ground_truth.md",
+        "labels": GT_DIR / "requests_2310_2320_retrieval_labels.json",
     },
     "tqdm": {
         "owner": "tqdm", "repo": "tqdm",
@@ -179,15 +190,19 @@ def run_repo(name: str, spec: dict, args, llm_key: str):
 
     t0 = time.perf_counter()
     github = GitHubAPI(spec["owner"], spec["repo"], os.getenv("GITHUB_API_KEY"))
-    pipe = CP4Pipeline(github, make_embedder(args.embedder), spec["newest"], spec["oldest"],
-                       embedder_name=args.embedder)
+    pipe = CP4Pipeline(github, make_embedder(args.embedder, args.max_seq_length), spec["newest"], spec["oldest"],
+                       embedder_name=embedder_tag(args.embedder, args.max_seq_length),
+                       filter_version=args.filter_version)
     fetch_s = round(time.perf_counter() - t0, 1)
 
     report = {"repo": f"{spec['owner']}/{spec['repo']}", "range": spec["range"],
               "newest_sha": spec["newest"], "oldest_sha": spec["oldest"],
-              "num_milestones": len(labels), "embedder": args.embedder, "fetch_and_parse_s": fetch_s}
+              "num_milestones": len(labels), "embedder": args.embedder,
+              "max_seq_length": args.max_seq_length, "filter_version": args.filter_version,
+              "fetch_and_parse_s": fetch_s}
     report["filter"] = filter_report(pipe, labels)
-    json.dump(pipe.dropped, open(out_dir / "filter_dropped.json", "w"), indent=2)
+    fsuffix = "" if args.filter_version == "v1" else f"_{args.filter_version}"
+    json.dump(pipe.dropped, open(out_dir / f"filter_dropped{fsuffix}.json", "w"), indent=2)
     print("[filter]", report["filter"])
 
     variants = [RetrievalConfig(f"{c}{'+filter' if f else ''}", chunking=c, use_filter=f)
@@ -214,12 +229,19 @@ def run_repo(name: str, spec: dict, args, llm_key: str):
 
 
 def suffix_for(args) -> str:
-    """bge-m3 is the reported embedder; smoke-test runs with 'hashing' get their own file names."""
-    return "" if args.embedder == "bge-m3" else f"_{args.embedder}"
+    """The default run (bge-m3, filter v1, no token cap) writes results.json / benchmark_results.md;
+    every other variant gets its own suffix so runs never overwrite each other."""
+    parts = []
+    if args.embedder != "bge-m3" or args.max_seq_length:
+        parts.append(embedder_tag(args.embedder, args.max_seq_length))
+    if args.filter_version != "v1":
+        parts.append(f"filter{args.filter_version}")
+    return "".join(f"_{p}" for p in parts)
 
 
 def write_markdown(reports: dict, args):
-    md = [f"# CP5 multi-repository benchmark (embedder: {args.embedder})", "",
+    md = [f"# CP5 multi-repository benchmark (embedder: {embedder_tag(args.embedder, args.max_seq_length)}, "
+          f"noise filter: {args.filter_version})", "",
           "Ground truth: condensed maintainer changelogs; labels map each milestone to its commits "
           "(see tests/test_ground_truth/*_retrieval_labels.json).", "",
           "## Ranges and noise filter", "",
@@ -273,16 +295,38 @@ def main():
     ap.add_argument("--retrieval-only", action="store_true", help="skip the OpenAI summaries and judge")
     ap.add_argument("--repeats", type=int, default=2)
     ap.add_argument("--chunkings", nargs="+", default=["per_commit", "per_file"], choices=["per_commit", "per_file"])
-    ap.add_argument("--embedder", default="bge-m3", choices=["bge-m3", "hashing"])
+    ap.add_argument("--embedder", default="bge-m3", choices=EMBEDDERS,
+                    help="bge-m3 (default), bge-small, minilm, or hashing (bag-of-words baseline, no download)")
+    ap.add_argument("--filter-version", default="v1", choices=["v1", "v2"],
+                    help="v2 adds the Checkpoint 6 docs-only and dependency-pin-only rules")
+    ap.add_argument("--max-seq-length", type=int, default=None,
+                    help="truncate embedding inputs to this many tokens (bge-m3 default 8192); 512 makes CPU runs much faster")
+    ap.add_argument("--table-only", action="store_true",
+                    help="rebuild benchmark_results.md/json from the per-repo results already in tests/test_output/cp5/")
     args = ap.parse_args()
     load_dotenv()
     os.chdir(ROOT)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
+    if args.table_only:
+        reports = {}
+        for name in REPOS:
+            path = OUT_DIR / name / f"results{suffix_for(args)}.json"
+            if path.exists():
+                reports[name] = json.load(open(path))
+        if not reports:
+            raise SystemExit("no per-repo results found in tests/test_output/cp5/")
+        json.dump(reports, open(OUT_DIR / f"benchmark_results{suffix_for(args)}.json", "w"), indent=2)
+        write_markdown(reports, args)
+        return
+
     llm_key = os.getenv("OPENAI_API_KEY")
     if not args.retrieval_only and not llm_key:
         raise SystemExit("OPENAI_API_KEY is not set; add it to .env or pass --retrieval-only")
 
-    reports = {name: run_repo(name, REPOS[name], args, llm_key) for name in args.repos}
+    reports = {}
+    for name in args.repos:
+        reports[name] = run_repo(name, REPOS[name], args, llm_key)
+        write_markdown(reports, args)  # keep the table current, so an interrupted run still leaves one
     json.dump(reports, open(OUT_DIR / f"benchmark_results{suffix_for(args)}.json", "w"), indent=2)
     write_markdown(reports, args)
 
