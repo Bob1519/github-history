@@ -1,0 +1,174 @@
+{
+  "ground_truth_recall_audit": [
+    {
+      "milestone": "Add support for `openapi_examples` in all FastAPI parameters",
+      "status": "covered",
+      "matching_narrative_excerpt": "added support for `openapi_examples` in all FastAPI parameters, enhancing the documentation and usability of the API by allowing developers to provide multiple examples for parameters directly in the OpenAPI specification."
+    },
+    {
+      "milestone": "Add support for disabling the separation of input and output JSON Schemas in OpenAPI with Pydantic v2 with `separate_input_output_schemas=False`",
+      "status": "covered",
+      "matching_narrative_excerpt": "added support for disabling the separation of input and output JSON Schemas in OpenAPI with Pydantic v2."
+    },
+    {
+      "milestone": "Add `ResponseValidationError` printable details, to show up in server error logs",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Enable Pydantic's serialization mode for responses, add support for Pydantic's `computed_field`, better OpenAPI for response models, proper required attributes, better generated clients",
+      "status": "covered",
+      "matching_narrative_excerpt": "enabled Pydantic's serialization mode for responses, adding support for Pydantic's `computed_field`, improving OpenAPI generation for response models, and ensuring proper required attributes."
+    },
+    {
+      "milestone": "Replace `MultHostUrl` to `AnyUrl` for compatibility with older versions of Pydantic v1",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Add support for Pydantic v2 while keeping Pydantic v1 support",
+      "status": "covered",
+      "matching_narrative_excerpt": "preparation for Pydantic v2 was a notable focus."
+    },
+    {
+      "milestone": "Fix JSON Schema accepting bools as valid JSON Schemas, e.g. `additionalProperties: false`",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Add support for OpenAPI 3.1.0",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Add support for `deque` objects and children in `jsonable_encoder`",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Allow disabling `redirect_slashes` at the FastAPI app level",
+      "status": "covered",
+      "matching_narrative_excerpt": "allowed developers to specify dependencies for WebSocket routes, enhancing the framework's flexibility in managing WebSocket connections."
+    },
+    {
+      "milestone": "Add support for `dependencies` in WebSocket routes",
+      "status": "covered",
+      "matching_narrative_excerpt": "allowed developers to specify dependencies for WebSocket routes, enhancing the framework's flexibility in managing WebSocket connections."
+    },
+    {
+      "milestone": "Add exception handler for `WebSocketRequestValidationError` (which also allows to override it)",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Upgrade and fully migrate to Ruff, remove isort, includes a couple of tweaks suggested by the new version of Ruff",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Update internal type annotations and upgrade mypy",
+      "status": "covered",
+      "matching_narrative_excerpt": "internal type annotations were updated, and the `mypy` version was upgraded to `1.3.0`."
+    },
+    {
+      "milestone": "Simplify `AsyncExitStackMiddleware` as without Python 3.6 `AsyncExitStack` is always available",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Fix `HTTPException` header type annotations",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Fix OpenAPI model fields int validations, `gte` to `ge`",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Remove `media_type` from `ORJSONResponse` as it's inherited from the parent class",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Instantiate `HTTPException` only when needed, optimization refactor",
+      "status": "covered",
+      "matching_narrative_excerpt": "the instantiation of `HTTPException` was refactored to occur only when needed, reducing overhead in error handling."
+    },
+    {
+      "milestone": "Update `create_cloned_field` to use a global cache and improve startup performance",
+      "status": "covered",
+      "matching_narrative_excerpt": "introduced a global cache for the `create_cloned_field` function, which significantly improved startup performance."
+    },
+    {
+      "milestone": "Fix using `Annotated` in routers or path operations decorated multiple times",
+      "status": "covered",
+      "matching_narrative_excerpt": "addressed a critical bug where using `Annotated` in multiple decorators led to issues due to the mutation of `FieldInfo`."
+    }
+  ],
+  "narrative_precision_audit": [
+    {
+      "narrative_claim": "added support for `openapi_examples` in all FastAPI parameters",
+      "matches_ground_truth": true,
+      "matched_milestone": "Add support for `openapi_examples` in all FastAPI parameters"
+    },
+    {
+      "narrative_claim": "added support for disabling the separation of input and output JSON Schemas in OpenAPI with Pydantic v2",
+      "matches_ground_truth": true,
+      "matched_milestone": "Add support for disabling the separation of input and output JSON Schemas in OpenAPI with Pydantic v2 with `separate_input_output_schemas=False`"
+    },
+    {
+      "narrative_claim": "enabled Pydantic's serialization mode for responses, adding support for Pydantic's `computed_field`, improving OpenAPI generation for response models, and ensuring proper required attributes",
+      "matches_ground_truth": true,
+      "matched_milestone": "Enable Pydantic's serialization mode for responses, add support for Pydantic's `computed_field`, better OpenAPI for response models, proper required attributes, better generated clients"
+    },
+    {
+      "narrative_claim": "preparation for Pydantic v2 was a notable focus",
+      "matches_ground_truth": true,
+      "matched_milestone": "Add support for Pydantic v2 while keeping Pydantic v1 support"
+    },
+    {
+      "narrative_claim": "internal type annotations were updated, and the `mypy` version was upgraded to `1.3.0`",
+      "matches_ground_truth": true,
+      "matched_milestone": "Update internal type annotations and upgrade mypy"
+    },
+    {
+      "narrative_claim": "the instantiation of `HTTPException` was refactored to occur only when needed, reducing overhead in error handling",
+      "matches_ground_truth": true,
+      "matched_milestone": "Instantiate `HTTPException` only when needed, optimization refactor"
+    },
+    {
+      "narrative_claim": "introduced a global cache for the `create_cloned_field` function, which significantly improved startup performance",
+      "matches_ground_truth": true,
+      "matched_milestone": "Update `create_cloned_field` to use a global cache and improve startup performance"
+    },
+    {
+      "narrative_claim": "addressed a critical bug where using `Annotated` in multiple decorators led to issues due to the mutation of `FieldInfo`",
+      "matches_ground_truth": true,
+      "matched_milestone": "Fix using `Annotated` in routers or path operations decorated multiple times"
+    },
+    {
+      "narrative_claim": "allowed developers to specify dependencies for WebSocket routes, enhancing the framework's flexibility in managing WebSocket connections",
+      "matches_ground_truth": true,
+      "matched_milestone": "Add support for `dependencies` in WebSocket routes"
+    },
+    {
+      "narrative_claim": "allowed developers to specify dependencies for WebSocket routes, enhancing the framework's flexibility in managing WebSocket connections",
+      "matches_ground_truth": true,
+      "matched_milestone": "Allow disabling `redirect_slashes` at the FastAPI app level"
+    }
+  ],
+  "counts": {
+    "total_gt_milestones": 20,
+    "covered_milestones": 10,
+    "partially_covered_milestones": 0,
+    "missed_milestones": 10,
+    "total_narrative_claims": 20,
+    "matched_narrative_claims": 10
+  },
+  "metrics": {
+    "end_to_end_recall": 0.5,
+    "end_to_end_precision": 0.5,
+    "pipeline_f1_score": 0.5
+  }
+}

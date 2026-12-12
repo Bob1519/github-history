@@ -1,0 +1,174 @@
+{
+  "ground_truth_recall_audit": [
+    {
+      "milestone": "Add support for `openapi_examples` in all FastAPI parameters.",
+      "status": "covered",
+      "matching_narrative_excerpt": "support for `openapi_examples` in FastAPI parameters was introduced (commit `1b714b3`)"
+    },
+    {
+      "milestone": "Add support for disabling the separation of input and output JSON Schemas in OpenAPI with Pydantic v2 with `separate_input_output_schemas=False`.",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Add `ResponseValidationError` printable details, to show up in server error logs.",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Enable Pydantic's serialization mode for responses, add support for Pydantic's `computed_field`, better OpenAPI for response models, proper required attributes, better generated clients.",
+      "status": "covered",
+      "matching_narrative_excerpt": "support for Pydantic's serialization mode for responses (commit `19a2c3bb`)"
+    },
+    {
+      "milestone": "Replace `MultHostUrl` to `AnyUrl` for compatibility with older versions of Pydantic v1.",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Add support for Pydantic v2 while keeping Pydantic v1 support.",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Fix JSON Schema accepting bools as valid JSON Schemas, e.g. `additionalProperties: false`.",
+      "status": "covered",
+      "matching_narrative_excerpt": "a fix was implemented to ensure that JSON Schema correctly handles boolean values, enhancing the robustness of the API's schema validation."
+    },
+    {
+      "milestone": "Add support for OpenAPI 3.1.0.",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Add support for `deque` objects and children in `jsonable_encoder`.",
+      "status": "covered",
+      "matching_narrative_excerpt": "support for `deque` objects was added to the `jsonable_encoder`"
+    },
+    {
+      "milestone": "Allow disabling `redirect_slashes` at the FastAPI app level.",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Add support for `dependencies` in WebSocket routes.",
+      "status": "covered",
+      "matching_narrative_excerpt": "support for `dependencies` in WebSocket routes (commit `d8b8f21`)"
+    },
+    {
+      "milestone": "Add exception handler for `WebSocketRequestValidationError` (which also allows to override it).",
+      "status": "covered",
+      "matching_narrative_excerpt": "an exception handler for `WebSocketRequestValidationError` was added, allowing developers to override it as needed."
+    },
+    {
+      "milestone": "Upgrade and fully migrate to Ruff, remove isort, includes a couple of tweaks suggested by the new version of Ruff.",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Update internal type annotations and upgrade mypy.",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Simplify `AsyncExitStackMiddleware` as without Python 3.6 `AsyncExitStack` is always available.",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Fix `HTTPException` header type annotations.",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Fix OpenAPI model fields int validations, `gte` to `ge`.",
+      "status": "covered",
+      "matching_narrative_excerpt": "the OpenAPI model fields' integer validations were fixed by changing `gte` to `ge`."
+    },
+    {
+      "milestone": "Remove `media_type` from `ORJSONResponse` as it's inherited from the parent class.",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Instantiate `HTTPException` only when needed, optimization refactor.",
+      "status": "covered",
+      "matching_narrative_excerpt": "an optimization refactor was made to instantiate `HTTPException` only when needed."
+    },
+    {
+      "milestone": "Update `create_cloned_field` to use a global cache and improve startup performance.",
+      "status": "covered",
+      "matching_narrative_excerpt": "the `create_cloned_field` function was updated to utilize a global cache."
+    },
+    {
+      "milestone": "Fix using `Annotated` in routers or path operations decorated multiple times.",
+      "status": "covered",
+      "matching_narrative_excerpt": "a notable enhancement was introduced which addressed a bug related to the use of `Annotated` in routers or path operations."
+    }
+  ],
+  "narrative_precision_audit": [
+    {
+      "narrative_claim": "support for `openapi_examples` in FastAPI parameters was introduced",
+      "matches_ground_truth": true,
+      "matched_milestone": "Add support for `openapi_examples` in all FastAPI parameters."
+    },
+    {
+      "narrative_claim": "support for Pydantic's serialization mode for responses",
+      "matches_ground_truth": true,
+      "matched_milestone": "Enable Pydantic's serialization mode for responses, add support for Pydantic's `computed_field`, better OpenAPI for response models, proper required attributes, better generated clients."
+    },
+    {
+      "narrative_claim": "a fix was implemented to ensure that JSON Schema correctly handles boolean values",
+      "matches_ground_truth": true,
+      "matched_milestone": "Fix JSON Schema accepting bools as valid JSON Schemas, e.g. `additionalProperties: false`."
+    },
+    {
+      "narrative_claim": "support for `deque` objects was added to the `jsonable_encoder`",
+      "matches_ground_truth": true,
+      "matched_milestone": "Add support for `deque` objects and children in `jsonable_encoder`."
+    },
+    {
+      "narrative_claim": "support for `dependencies` in WebSocket routes",
+      "matches_ground_truth": true,
+      "matched_milestone": "Add support for `dependencies` in WebSocket routes."
+    },
+    {
+      "narrative_claim": "an exception handler for `WebSocketRequestValidationError` was added, allowing developers to override it as needed.",
+      "matches_ground_truth": true,
+      "matched_milestone": "Add exception handler for `WebSocketRequestValidationError` (which also allows to override it)."
+    },
+    {
+      "narrative_claim": "the OpenAPI model fields' integer validations were fixed by changing `gte` to `ge`.",
+      "matches_ground_truth": true,
+      "matched_milestone": "Fix OpenAPI model fields int validations, `gte` to `ge`."
+    },
+    {
+      "narrative_claim": "an optimization refactor was made to instantiate `HTTPException` only when needed.",
+      "matches_ground_truth": true,
+      "matched_milestone": "Instantiate `HTTPException` only when needed, optimization refactor."
+    },
+    {
+      "narrative_claim": "the `create_cloned_field` function was updated to utilize a global cache.",
+      "matches_ground_truth": true,
+      "matched_milestone": "Update `create_cloned_field` to use a global cache and improve startup performance."
+    },
+    {
+      "narrative_claim": "a notable enhancement was introduced which addressed a bug related to the use of `Annotated` in routers or path operations.",
+      "matches_ground_truth": true,
+      "matched_milestone": "Fix using `Annotated` in routers or path operations decorated multiple times."
+    }
+  ],
+  "counts": {
+    "total_gt_milestones": 20,
+    "covered_milestones": 10,
+    "partially_covered_milestones": 0,
+    "missed_milestones": 10,
+    "total_narrative_claims": 20,
+    "matched_narrative_claims": 10
+  },
+  "metrics": {
+    "end_to_end_recall": 0.5,
+    "end_to_end_precision": 0.5,
+    "pipeline_f1_score": 0.5
+  }
+}

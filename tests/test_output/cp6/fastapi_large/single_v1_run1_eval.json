@@ -1,0 +1,174 @@
+{
+  "ground_truth_recall_audit": [
+    {
+      "milestone": "Add support for openapi_examples in all FastAPI parameters",
+      "status": "covered",
+      "matching_narrative_excerpt": "the addition of support for openapi_examples in all FastAPI parameters"
+    },
+    {
+      "milestone": "Add support for disabling the separation of input and output JSON Schemas in OpenAPI with Pydantic v2 with separate_input_output_schemas=False",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Add ResponseValidationError printable details, to show up in server error logs",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Enable Pydantic's serialization mode for responses, add support for Pydantic's computed_field, better OpenAPI for response models, proper required attributes, better generated clients",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Replace MultHostUrl to AnyUrl for compatibility with older versions of Pydantic v1",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Add support for Pydantic v2 while keeping Pydantic v1 support",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Fix JSON Schema accepting bools as valid JSON Schemas, e.g. additionalProperties: false",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Add support for OpenAPI 3.1.0",
+      "status": "covered",
+      "matching_narrative_excerpt": "addition of tests for new features, such as OpenAPI 3.1.0 support"
+    },
+    {
+      "milestone": "Add support for deque objects and children in jsonable_encoder",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Allow disabling redirect_slashes at the FastAPI app level",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Add support for dependencies in WebSocket routes",
+      "status": "covered",
+      "matching_narrative_excerpt": "support for WebSocket routes and the addition of an exception handler for WebSocketRequestValidationError"
+    },
+    {
+      "milestone": "Add exception handler for WebSocketRequestValidationError (which also allows to override it)",
+      "status": "covered",
+      "matching_narrative_excerpt": "addition of an exception handler for WebSocketRequestValidationError"
+    },
+    {
+      "milestone": "Upgrade and fully migrate to Ruff, remove isort, includes a couple of tweaks suggested by the new version of Ruff",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Update internal type annotations and upgrade mypy",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Simplify AsyncExitStackMiddleware as without Python 3.6 AsyncExitStack is always available",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Fix HTTPException header type annotations",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Fix OpenAPI model fields int validations, gte to ge",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Remove media_type from ORJSONResponse as it's inherited from the parent class",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Instantiate HTTPException only when needed, optimization refactor",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Update create_cloned_field to use a global cache and improve startup performance",
+      "status": "covered",
+      "matching_narrative_excerpt": "a significant update was made to the create_cloned_field function in fastapi/utils.py, introducing a global cache to improve startup performance"
+    },
+    {
+      "milestone": "Fix using Annotated in routers or path operations decorated multiple times",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    }
+  ],
+  "narrative_precision_audit": [
+    {
+      "narrative_claim": "support for openapi_examples in all FastAPI parameters",
+      "matches_ground_truth": true,
+      "matched_milestone": "Add support for openapi_examples in all FastAPI parameters"
+    },
+    {
+      "narrative_claim": "support for OpenAPI 3.1.0",
+      "matches_ground_truth": true,
+      "matched_milestone": "Add support for OpenAPI 3.1.0"
+    },
+    {
+      "narrative_claim": "support for WebSocket routes",
+      "matches_ground_truth": true,
+      "matched_milestone": "Add support for dependencies in WebSocket routes"
+    },
+    {
+      "narrative_claim": "addition of an exception handler for WebSocketRequestValidationError",
+      "matches_ground_truth": true,
+      "matched_milestone": "Add exception handler for WebSocketRequestValidationError (which also allows to override it)"
+    },
+    {
+      "narrative_claim": "a significant update was made to the create_cloned_field function in fastapi/utils.py, introducing a global cache to improve startup performance",
+      "matches_ground_truth": true,
+      "matched_milestone": "Update create_cloned_field to use a global cache and improve startup performance"
+    },
+    {
+      "narrative_claim": "updates to the documentation and versioning in fastapi/__init__.py",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "expansion of localization efforts, particularly with the addition of Russian and Urdu translations for various documentation files",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "enhancing the quality and consistency of its test suite",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "optimizing the framework's efficiency",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "improving build times and ensuring that the documentation is always up-to-date",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    }
+  ],
+  "counts": {
+    "total_gt_milestones": 20,
+    "covered_milestones": 6,
+    "partially_covered_milestones": 0,
+    "missed_milestones": 14,
+    "total_narrative_claims": 10,
+    "matched_narrative_claims": 5
+  },
+  "metrics": {
+    "end_to_end_recall": 0.25,
+    "end_to_end_precision": 0.5,
+    "pipeline_f1_score": 0.333
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "ground_truth_recall_audit": [
+    {
+      "milestone": "Add support for `openapi_examples` in all FastAPI parameters.",
+      "status": "covered",
+      "matching_narrative_excerpt": "The introduction of new features, such as support for `openapi_examples` in FastAPI parameters (commit `1b714b`), further exemplified the framework's evolution."
+    },
+    {
+      "milestone": "Add support for disabling the separation of input and output JSON Schemas in OpenAPI with Pydantic v2 with `separate_input_output_schemas=False`.",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Add `ResponseValidationError` printable details, to show up in server error logs.",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Enable Pydantic's serialization mode for responses, add support for Pydantic's `computed_field`, better OpenAPI for response models, proper required attributes, better generated clients.",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Replace `MultHostUrl` to `AnyUrl` for compatibility with older versions of Pydantic v1.",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Add support for Pydantic v2 while keeping Pydantic v1 support.",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Fix JSON Schema accepting bools as valid JSON Schemas, e.g. `additionalProperties: false`.",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Add support for OpenAPI 3.1.0.",
+      "status": "covered",
+      "matching_narrative_excerpt": "The repository saw a pivotal change with the introduction of support for OpenAPI 3.1.0 on June 30, 2023 (commit `7dad5a`)."
+    },
+    {
+      "milestone": "Allow disabling `redirect_slashes` at the FastAPI app level.",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Add support for `dependencies` in WebSocket routes.",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Add exception handler for `WebSocketRequestValidationError` (which also allows to override it).",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Upgrade and fully migrate to Ruff, remove isort, includes a couple of tweaks suggested by the new version of Ruff.",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Update internal type annotations and upgrade mypy.",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Simplify `AsyncExitStackMiddleware` as without Python 3.6 `AsyncExitStack` is always available.",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Fix `HTTPException` header type annotations.",
+      "status": "covered",
+      "matching_narrative_excerpt": "Throughout June and July, several bug fixes were implemented, including adjustments to type annotations in the `HTTPException` class (commit `6dd8e5`)."
+    },
+    {
+      "milestone": "Fix OpenAPI model fields int validations, `gte` to `ge`.",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Remove `media_type` from `ORJSONResponse` as it's inherited from the parent class.",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Instantiate `HTTPException` only when needed, optimization refactor.",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Update `create_cloned_field` to use a global cache and improve startup performance.",
+      "status": "covered",
+      "matching_narrative_excerpt": "On June 3, 2023 (commit `27618a`), a significant performance enhancement was introduced by updating the `create_cloned_field` function to utilize a global cache."
+    },
+    {
+      "milestone": "Fix using `Annotated` in routers or path operations decorated multiple times.",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    }
+  ],
+  "narrative_precision_audit": [
+    {
+      "narrative_claim": "The evolution of the FastAPI repository reflects a continuous commitment to enhancing performance, usability, and compliance with modern standards in API development.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "The commits from March to August 2023 illustrate significant architectural changes, feature expansions, and improvements in testing and documentation.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "The journey begins with the release of version 0.95.0 on March 18, 2023 (commit `d666ccb`).",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "This release likely encapsulated various enhancements, setting the stage for subsequent improvements.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "The focus then shifted towards preparing for compatibility with Pydantic v2, as seen in the commit on May 8, 2023 (commit `50c1a9`), where extensive refactoring of OpenAPI tests was undertaken.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "This refactor not only streamlined the test structure but also ensured that the tests would effectively validate the new features introduced by Pydantic v2.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "Further commits in May continued this trend of improving test consistency and simplification (commit `f00f0de`).",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "This involved refactoring tests to ensure they were easier to read and maintain, which is crucial for a growing codebase.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "The focus on testing was paramount as it laid the groundwork for the reliability of new features, particularly those related to OpenAPI specifications.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "On June 3, 2023 (commit `27618a`), a significant performance enhancement was introduced by updating the `create_cloned_field` function to utilize a global cache.",
+      "matches_ground_truth": true,
+      "matched_milestone": "Update `create_cloned_field` to use a global cache and improve startup performance."
+    },
+    {
+      "narrative_claim": "This change aimed to improve startup performance, which is critical for frameworks like FastAPI that prioritize speed and efficiency.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "The introduction of a caching mechanism for cloned types demonstrated an architectural shift towards optimizing resource management.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "The repository saw a pivotal change with the introduction of support for OpenAPI 3.1.0 on June 30, 2023 (commit `7dad5a`).",
+      "matches_ground_truth": true,
+      "matched_milestone": "Add support for OpenAPI 3.1.0."
+    },
+    {
+      "narrative_claim": "This update included modifications to the OpenAPI models to align with JSON Schema 2020-12, enhancing the framework's compliance with the latest standards.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "The commit also emphasized the importance of webhooks and improved the handling of OpenAPI metadata, showcasing FastAPI's adaptability to evolving API specifications.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "Throughout June and July, several bug fixes were implemented, including adjustments to type annotations in the `HTTPException` class (commit `6dd8e5`).",
+      "matches_ground_truth": true,
+      "matched_milestone": "Fix `HTTPException` header type annotations."
+    },
+    {
+      "narrative_claim": "These changes not only improved the robustness of the framework but also ensured that the type system remained consistent and reliable, which is essential for developers relying on FastAPI's type hints for building APIs.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "The commits also reflect a maturation of the Continuous Integration (CI) and Continuous Deployment (CD) processes.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "For instance, on June 11, 2023 (commit `f5844e`), updates to the CI cache were made to enhance dependency management, ensuring that installations would succeed even when dependencies changed.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "This was followed by a series of commits that optimized the documentation build process, allowing for faster and more efficient documentation updates (commits `42d0d6`, `c09e5c`, and `5656ed`).",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "The introduction of new features, such as support for `openapi_examples` in FastAPI parameters (commit `1b714b`), further exemplified the framework's evolution.",
+      "matches_ground_truth": true,
+      "matched_milestone": "Add support for `openapi_examples` in all FastAPI parameters."
+    },
+    {
+      "narrative_claim": "This feature allows developers to provide multiple examples for API parameters, enhancing the usability of the generated documentation.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "The accompanying documentation updates ensured that users could easily understand and implement these new capabilities.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "By the end of August 2023, with the release of version 0.103.0 (commit `415eb1`), FastAPI had solidified its position as a leading framework for building APIs in Python.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "The repository's evolution during this period showcases a deliberate focus on performance, compliance with standards, and user experience, all supported by a robust testing framework and CI/CD processes.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "The ongoing enhancements reflect a vibrant community and a commitment to maintaining FastAPI as a modern, high-performance tool for developers.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    }
+  ],
+  "counts": {
+    "total_gt_milestones": 20,
+    "covered_milestones": 5,
+    "partially_covered_milestones": 0,
+    "missed_milestones": 15,
+    "total_narrative_claims": 36,
+    "matched_narrative_claims": 5
+  },
+  "metrics": {
+    "end_to_end_recall": 0.25,
+    "end_to_end_precision": 0.139,
+    "pipeline_f1_score": 0.188
+  }
+}

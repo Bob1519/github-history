@@ -1,0 +1,224 @@
+{
+  "ground_truth_recall_audit": [
+    {
+      "milestone": "Add support for `openapi_examples` in all FastAPI parameters",
+      "status": "covered",
+      "matching_narrative_excerpt": "The addition of support for OpenAPI examples in parameters (commit `1b714b`) further enriched the documentation, providing users with clearer guidance on how to utilize the framework's features effectively."
+    },
+    {
+      "milestone": "Add support for disabling the separation of input and output JSON Schemas in OpenAPI with Pydantic v2 with `separate_input_output_schemas=False`",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Add `ResponseValidationError` printable details, to show up in server error logs",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Enable Pydantic's serialization mode for responses, add support for Pydantic's `computed_field`, better OpenAPI for response models, proper required attributes, better generated clients",
+      "status": "partially_covered",
+      "matching_narrative_excerpt": "Commit `19a2c3` enabled Pydantic's serialization mode for responses, enhancing the framework's ability to generate accurate and efficient API responses."
+    },
+    {
+      "milestone": "Replace `MultHostUrl` to `AnyUrl` for compatibility with older versions of Pydantic v1",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Add support for Pydantic v2 while keeping Pydantic v1 support",
+      "status": "covered",
+      "matching_narrative_excerpt": "The transition to Pydantic v2 brought about necessary adjustments in the codebase."
+    },
+    {
+      "milestone": "New Pydantic Field parameters for Query, Path, Body; regex deprecated in favour of pattern",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Fix JSON Schema accepting bools as valid JSON Schemas, e.g. `additionalProperties: false`",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Add support for OpenAPI 3.1.0",
+      "status": "covered",
+      "matching_narrative_excerpt": "The updates included support for OpenAPI 3.1.0, which brought new capabilities such as webhooks and improved JSON Schema handling."
+    },
+    {
+      "milestone": "Add support for `deque` objects and children in `jsonable_encoder`",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Allow disabling `redirect_slashes` at the FastAPI app level",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Add support for `dependencies` in WebSocket routes",
+      "status": "covered",
+      "matching_narrative_excerpt": "The introduction of new features continued with the addition of an exception handler for `WebSocketRequestValidationError` in commit `ab03f2`, which expanded FastAPI's capabilities in handling WebSocket connections."
+    },
+    {
+      "milestone": "Add exception handler for `WebSocketRequestValidationError` (which also allows to override it)",
+      "status": "covered",
+      "matching_narrative_excerpt": "The introduction of new features continued with the addition of an exception handler for `WebSocketRequestValidationError` in commit `ab03f2`, which expanded FastAPI's capabilities in handling WebSocket connections."
+    },
+    {
+      "milestone": "Upgrade and fully migrate to Ruff, remove isort, includes a couple of tweaks suggested by the new version of Ruff",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Update internal type annotations and upgrade mypy",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Simplify `AsyncExitStackMiddleware` as without Python 3.6 `AsyncExitStack` is always available",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Fix `HTTPException` header type annotations",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Fix OpenAPI model fields int validations, `gte` to `ge`",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Remove `media_type` from `ORJSONResponse` as it's inherited from the parent class",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Instantiate `HTTPException` only when needed, optimization refactor",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    },
+    {
+      "milestone": "Update `create_cloned_field` to use a global cache and improve startup performance",
+      "status": "covered",
+      "matching_narrative_excerpt": "Commit `27618a` introduced a global cache for the `create_cloned_field` function, improving startup performance by reducing unnecessary cloning operations."
+    },
+    {
+      "milestone": "Fix using `Annotated` in routers or path operations decorated multiple times",
+      "status": "missed",
+      "matching_narrative_excerpt": null
+    }
+  ],
+  "narrative_precision_audit": [
+    {
+      "narrative_claim": "The evolution of the FastAPI repository from March to August 2023 showcases a dynamic trajectory of feature enhancements, architectural refinements, and infrastructure improvements, particularly in response to the integration of Pydantic v2 and the adoption of OpenAPI 3.1.0.",
+      "matches_ground_truth": true,
+      "matched_milestone": "Add support for Pydantic v2 while keeping Pydantic v1 support"
+    },
+    {
+      "narrative_claim": "The repository marked the release of version 0.95.0 (commit `d666ccb`) which likely included foundational improvements and bug fixes.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "The focus shifted towards preparing the codebase for Pydantic v2, as evidenced by the extensive refactoring of OpenAPI tests in commit `50c1a9` on May 8.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "This refactor not only streamlined the tests but also ensured compatibility with the upcoming Pydantic version, which is crucial for maintaining the framework's reliability and performance.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "The introduction of new features continued with the addition of an exception handler for `WebSocketRequestValidationError` in commit `ab03f2`, which expanded FastAPI's capabilities in handling WebSocket connections.",
+      "matches_ground_truth": true,
+      "matched_milestone": "Add exception handler for `WebSocketRequestValidationError` (which also allows to override it)"
+    },
+    {
+      "narrative_claim": "This enhancement reflects a growing emphasis on real-time communication features within the framework, catering to modern application requirements.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "Commit `27618a` introduced a global cache for the `create_cloned_field` function, improving startup performance by reducing unnecessary cloning operations.",
+      "matches_ground_truth": true,
+      "matched_milestone": "Update `create_cloned_field` to use a global cache and improve startup performance"
+    },
+    {
+      "narrative_claim": "This change indicates a proactive approach to performance optimization, which is critical for high-demand applications.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "The transition to Pydantic v2 brought about necessary adjustments in the codebase.",
+      "matches_ground_truth": true,
+      "matched_milestone": "Add support for Pydantic v2 while keeping Pydantic v1 support"
+    },
+    {
+      "narrative_claim": "Commit `19a2c3` enabled Pydantic's serialization mode for responses, enhancing the framework's ability to generate accurate and efficient API responses.",
+      "matches_ground_truth": true,
+      "matched_milestone": "Enable Pydantic's serialization mode for responses, add support for Pydantic's `computed_field`, better OpenAPI for response models, proper required attributes, better generated clients"
+    },
+    {
+      "narrative_claim": "This change not only improved the response handling but also aligned FastAPI with the latest advancements in Pydantic, ensuring that developers could leverage new features seamlessly.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "The maturation of testing practices is evident in the extensive updates to the test suite, particularly with the introduction of tests for Pydantic v2's features, such as `computed_field` (commit `19a2c3`).",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "The repository saw a concerted effort to ensure that all new features were thoroughly tested, which is crucial for maintaining the framework's reliability as it evolves.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "Additionally, improvements to the Continuous Integration (CI) workflows were implemented, as seen in commit `f5844e` where the CI cache was updated to handle dependency changes more effectively.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "This enhancement not only streamlined the development process but also reduced the likelihood of build failures due to outdated dependencies.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "Documentation improvements were a recurring theme, with multiple commits focused on refining the documentation structure and content.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "For instance, commit `42d0d6` introduced a more efficient CI process for building and deploying documentation, ensuring that updates were reflected promptly.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "The release of version 0.103.0 (commit `415eb1`) encapsulated these enhancements, showcasing the repository's commitment to continuous improvement and user satisfaction.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    },
+    {
+      "narrative_claim": "As the repository continues to grow, these foundational changes will likely pave the way for even more innovative features and improvements in the future.",
+      "matches_ground_truth": false,
+      "matched_milestone": "none - noise/unverified"
+    }
+  ],
+  "counts": {
+    "total_gt_milestones": 20,
+    "covered_milestones": 7,
+    "partially_covered_milestones": 1,
+    "missed_milestones": 12,
+    "total_narrative_claims": 20,
+    "matched_narrative_claims": 6
+  },
+  "metrics": {
+    "end_to_end_recall": 0.325,
+    "end_to_end_precision": 0.3,
+    "pipeline_f1_score": 0.312
+  }
+}
